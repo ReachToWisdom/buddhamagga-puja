@@ -1,0 +1,1829 @@
+{
+  "version": 1,
+  "bookKey": "pandita-morning-5",
+  "audioFile": "pandita-morning-5.mp3",
+  "textSignature": "fnv1a-6125278e",
+  "duration": 1096.176,
+  "complete": true,
+  "manualMode": true,
+  "analysis": "rms-silence-gap-sentence-v1",
+  "analysisDetails": {
+    "method": "adaptive-rms-pause-dp",
+    "pauseCount": 849,
+    "selectedBoundaryCount": 107,
+    "thresholdDb": -38.3,
+    "frameSeconds": 0.02,
+    "sampleRate": 16000
+  },
+  "cues": [
+    {
+      "paragraphIndex": 2,
+      "syncIndex": 0,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 0.02,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 4,
+      "syncIndex": 1,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 10.68,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 6,
+      "syncIndex": 2,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 19.144,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 8,
+      "syncIndex": 3,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 24.8,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 10,
+      "syncIndex": 4,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 33.597,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 12,
+      "syncIndex": 5,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 38.38,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 16,
+      "syncIndex": 6,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 47.78,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 18,
+      "syncIndex": 7,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 58.16,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 20,
+      "syncIndex": 8,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 64.632,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 22,
+      "syncIndex": 9,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 68.38,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 24,
+      "syncIndex": 10,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 76.895,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 26,
+      "syncIndex": 11,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 83.6,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 28,
+      "syncIndex": 12,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 87.842,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 30,
+      "syncIndex": 13,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 96.12,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 32,
+      "syncIndex": 14,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 103.26,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 34,
+      "syncIndex": 15,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 110.423,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 38,
+      "syncIndex": 16,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 115.58,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 40,
+      "syncIndex": 17,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 126.06,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 42,
+      "syncIndex": 18,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 135.04,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 44,
+      "syncIndex": 19,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 140.64,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 46,
+      "syncIndex": 20,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 149.699,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 48,
+      "syncIndex": 21,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 154.7,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 50,
+      "syncIndex": 22,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 157.311,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 54,
+      "syncIndex": 23,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 167.54,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 56,
+      "syncIndex": 24,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 171.116,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 58,
+      "syncIndex": 25,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 182.68,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 60,
+      "syncIndex": 26,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 190.951,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 62,
+      "syncIndex": 27,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 197.76,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 67,
+      "syncIndex": 28,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 205.36,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 69,
+      "syncIndex": 29,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 218.9,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 71,
+      "syncIndex": 30,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 230.94,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 75,
+      "syncIndex": 31,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 243.2,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 78,
+      "syncIndex": 32,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 248.678,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 81,
+      "syncIndex": 33,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 254.62,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 84,
+      "syncIndex": 34,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 260.429,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 86,
+      "syncIndex": 35,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 268.107,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 88,
+      "syncIndex": 36,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 276.32,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 90,
+      "syncIndex": 37,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 284,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 92,
+      "syncIndex": 38,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 292.68,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 94,
+      "syncIndex": 39,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 300.254,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 97,
+      "syncIndex": 40,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 309,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 100,
+      "syncIndex": 41,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 318.718,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 103,
+      "syncIndex": 42,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 328.765,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 106,
+      "syncIndex": 43,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 339.815,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 109,
+      "syncIndex": 44,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 350.28,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 112,
+      "syncIndex": 45,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 364.14,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 116,
+      "syncIndex": 46,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 379.14,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 118,
+      "syncIndex": 47,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 390.654,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 121,
+      "syncIndex": 48,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 404.74,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 123,
+      "syncIndex": 49,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 413.55,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 125,
+      "syncIndex": 50,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 424,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 127,
+      "syncIndex": 51,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 433.725,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 130,
+      "syncIndex": 52,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 448.16,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 132,
+      "syncIndex": 53,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 458.2,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 134,
+      "syncIndex": 54,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 467.934,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 137,
+      "syncIndex": 55,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 482.2,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 139,
+      "syncIndex": 56,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 487.275,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 141,
+      "syncIndex": 57,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 494.44,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 143,
+      "syncIndex": 58,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 501.54,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 145,
+      "syncIndex": 59,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 511.18,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 148,
+      "syncIndex": 60,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 525.34,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 150,
+      "syncIndex": 61,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 533.243,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 152,
+      "syncIndex": 62,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 543.371,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 155,
+      "syncIndex": 63,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 557.56,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 157,
+      "syncIndex": 64,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 565.1,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 159,
+      "syncIndex": 65,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 575.2,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 161,
+      "syncIndex": 66,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 585.02,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 163,
+      "syncIndex": 67,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 595.24,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 166,
+      "syncIndex": 68,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 609.42,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 168,
+      "syncIndex": 69,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 617.981,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 170,
+      "syncIndex": 70,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 626.705,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 172,
+      "syncIndex": 71,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 635.54,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 174,
+      "syncIndex": 72,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 643.853,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 176,
+      "syncIndex": 73,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 653.067,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 178,
+      "syncIndex": 74,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 662.74,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 180,
+      "syncIndex": 75,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 669,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 182,
+      "syncIndex": 76,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 679.52,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 184,
+      "syncIndex": 77,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 693.8,
+      "source": "rms-silence-gap",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 186,
+      "syncIndex": 78,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 698.244,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 188,
+      "syncIndex": 79,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 706.771,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 191,
+      "syncIndex": 80,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 711.2,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 193,
+      "syncIndex": 81,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 721.9,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 195,
+      "syncIndex": 82,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 732.25,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 197,
+      "syncIndex": 83,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 737.45,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 199,
+      "syncIndex": 84,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 742.85,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 201,
+      "syncIndex": 85,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 747.95,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 203,
+      "syncIndex": 86,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 753.35,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 205,
+      "syncIndex": 87,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 764.65,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 207,
+      "syncIndex": 88,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 773.4,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 209,
+      "syncIndex": 89,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 782.2,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 211,
+      "syncIndex": 90,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 790.45,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 213,
+      "syncIndex": 91,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 799.05,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 215,
+      "syncIndex": 92,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 808,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 217,
+      "syncIndex": 93,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 816.8,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 219,
+      "syncIndex": 94,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 822.65,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 221,
+      "syncIndex": 95,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 832.9,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 223,
+      "syncIndex": 96,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 846.95,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 225,
+      "syncIndex": 97,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 851.25,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 227,
+      "syncIndex": 98,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 859.53,
+      "source": "manual-insert",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 230,
+      "syncIndex": 99,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 864.1,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 232,
+      "syncIndex": 100,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 870.05,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 234,
+      "syncIndex": 101,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 875.7,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 236,
+      "syncIndex": 102,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 880.85,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 238,
+      "syncIndex": 103,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 886.5,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 240,
+      "syncIndex": 104,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 891.8,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 243,
+      "syncIndex": 105,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 898.1,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 245,
+      "syncIndex": 106,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 904,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 247,
+      "syncIndex": 107,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 909.8,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 249,
+      "syncIndex": 108,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 915.05,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 251,
+      "syncIndex": 109,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 920.8,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 253,
+      "syncIndex": 110,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 926.1,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 256,
+      "syncIndex": 111,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 932.6,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 258,
+      "syncIndex": 112,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 938.45,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 260,
+      "syncIndex": 113,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 944.05,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 262,
+      "syncIndex": 114,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 949.2,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 264,
+      "syncIndex": 115,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 954.85,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 266,
+      "syncIndex": 116,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 960.2,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 270,
+      "syncIndex": 117,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 968.9,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 273,
+      "syncIndex": 118,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 978.75,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 276,
+      "syncIndex": 119,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 989.45,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 279,
+      "syncIndex": 120,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 1001.15,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 282,
+      "syncIndex": 121,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 1009.35,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 286,
+      "syncIndex": 122,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 1020.65,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 288,
+      "syncIndex": 123,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 1045.1,
+      "source": "audio-verified",
+      "unassigned": false
+    },
+    {
+      "paragraphIndex": 290,
+      "syncIndex": 124,
+      "fragmentIndex": 0,
+      "repeatCount": 1,
+      "time": 1071.05,
+      "source": "audio-verified",
+      "unassigned": false
+    }
+  ],
+  "manualAdjustments": [],
+  "positionHistory": [
+    {
+      "at": 1794514537726,
+      "action": "마커 추가",
+      "paragraphIndex": 6,
+      "syncIndex": 2,
+      "position": 3,
+      "text": "운핫사 빠띠가-따-야,",
+      "beforeTime": null,
+      "afterTime": 19.144,
+      "saved": true
+    },
+    {
+      "at": 1794514573322,
+      "action": "마커 추가",
+      "paragraphIndex": 10,
+      "syncIndex": 4,
+      "position": 5,
+      "text": "빠띠가-따-야.",
+      "beforeTime": null,
+      "afterTime": 33.597,
+      "saved": true
+    },
+    {
+      "at": 1794514607304,
+      "action": "마커 추가",
+      "paragraphIndex": 20,
+      "syncIndex": 8,
+      "position": 9,
+      "text": "나 위부-사나-야.",
+      "beforeTime": null,
+      "afterTime": 64.632,
+      "saved": true
+    },
+    {
+      "at": 1794514623204,
+      "action": "마커 추가",
+      "paragraphIndex": 24,
+      "syncIndex": 10,
+      "position": 11,
+      "text": "야-빠나-야, 위힝수-빠라띠야-,",
+      "beforeTime": null,
+      "afterTime": 76.895,
+      "saved": true
+    },
+    {
+      "at": 1794514635611,
+      "action": "마커 추가",
+      "paragraphIndex": 28,
+      "syncIndex": 12,
+      "position": 13,
+      "text": "이띠 뿌라-난짜 웨-다낭 빠띠항카-미.",
+      "beforeTime": null,
+      "afterTime": 87.842,
+      "saved": true
+    },
+    {
+      "at": 1794514661110,
+      "action": "마커 추가",
+      "paragraphIndex": 34,
+      "syncIndex": 15,
+      "position": 16,
+      "text": "파-수위하-로- 짜.",
+      "beforeTime": null,
+      "afterTime": 110.423,
+      "saved": true
+    },
+    {
+      "at": 1794514704786,
+      "action": "마커 추가",
+      "paragraphIndex": 46,
+      "syncIndex": 20,
+      "position": 21,
+      "text": "빠띠가-따-야.",
+      "beforeTime": null,
+      "afterTime": 149.699,
+      "saved": true
+    },
+    {
+      "at": 1794514716087,
+      "action": "마커 추가",
+      "paragraphIndex": 50,
+      "syncIndex": 22,
+      "position": 23,
+      "text": "우뚜·빠릿싸야·위노-다나·빠띠살라-나-라-맏탕.",
+      "beforeTime": null,
+      "afterTime": 157.311,
+      "saved": true
+    },
+    {
+      "at": 1794514840821,
+      "action": "마커 추가",
+      "paragraphIndex": 56,
+      "syncIndex": 24,
+      "position": 25,
+      "text": "길라-나·빳짜야·베-삿자·빠릭카-랑 빠띠세-와-미.",
+      "beforeTime": null,
+      "afterTime": 171.116,
+      "saved": true
+    },
+    {
+      "at": 1794514862669,
+      "action": "마커 삭제",
+      "paragraphIndex": 58,
+      "syncIndex": 25,
+      "position": 26,
+      "text": "야-와데-와 웁빤나-낭 웨이야바-디까-낭",
+      "beforeTime": 172.88,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794514872495,
+      "action": "마커 추가",
+      "paragraphIndex": 60,
+      "syncIndex": 26,
+      "position": 27,
+      "text": "웨-다나-낭 빠띠가-따-야,",
+      "beforeTime": null,
+      "afterTime": 190.951,
+      "saved": true
+    },
+    {
+      "at": 1794516847732,
+      "action": "마커 삭제",
+      "paragraphIndex": 71,
+      "syncIndex": 30,
+      "position": 31,
+      "text": "나모- 땃싸 바가와또- 아라하또- 삼마-삼붇닷싸.",
+      "beforeTime": 226.2,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794516874484,
+      "action": "마커 추가",
+      "paragraphIndex": 78,
+      "syncIndex": 32,
+      "position": 33,
+      "text": "담망 사라낭 갓차-미.",
+      "beforeTime": null,
+      "afterTime": 248.678,
+      "saved": true
+    },
+    {
+      "at": 1794516885816,
+      "action": "마커 추가",
+      "paragraphIndex": 84,
+      "syncIndex": 34,
+      "position": 35,
+      "text": "두띠얌삐, 붇당 사라낭 갓차-미.",
+      "beforeTime": null,
+      "afterTime": 260.429,
+      "saved": true
+    },
+    {
+      "at": 1794516895079,
+      "action": "마커 추가",
+      "paragraphIndex": 86,
+      "syncIndex": 35,
+      "position": 36,
+      "text": "두띠얌삐, 담망 사라낭 갓차-미.",
+      "beforeTime": null,
+      "afterTime": 268.107,
+      "saved": true
+    },
+    {
+      "at": 1794516923227,
+      "action": "마커 추가",
+      "paragraphIndex": 94,
+      "syncIndex": 39,
+      "position": 40,
+      "text": "따띠얌삐, 상강 사라낭 갓차-미.",
+      "beforeTime": null,
+      "afterTime": 300.254,
+      "saved": true
+    },
+    {
+      "at": 1794516946193,
+      "action": "마커 추가",
+      "paragraphIndex": 100,
+      "syncIndex": 41,
+      "position": 42,
+      "text": "2. 아딘나-다-나- 웨-라마니·식카-빠당 사마-디야-미.",
+      "beforeTime": null,
+      "afterTime": 318.718,
+      "saved": true
+    },
+    {
+      "at": 1794516954316,
+      "action": "마커 추가",
+      "paragraphIndex": 103,
+      "syncIndex": 42,
+      "position": 43,
+      "text": "3. 까메수밋차-짜-라- 웨-라마니·식카-빠당 사마-디야-미.",
+      "beforeTime": null,
+      "afterTime": 328.765,
+      "saved": true
+    },
+    {
+      "at": 1794516965400,
+      "action": "마커 추가",
+      "paragraphIndex": 106,
+      "syncIndex": 43,
+      "position": 44,
+      "text": "4. 무사-와-다- 웨-라마니·식카-빠당 사마-디야-미.",
+      "beforeTime": null,
+      "afterTime": 339.815,
+      "saved": true
+    },
+    {
+      "at": 1794516983775,
+      "action": "마커 삭제",
+      "paragraphIndex": 112,
+      "syncIndex": 45,
+      "position": 46,
+      "text": "이당 메- 실-랑 막가팔라냐-낫사 빳짜요- 호-뚜.",
+      "beforeTime": 357.46,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794517031199,
+      "action": "마커 추가",
+      "paragraphIndex": 118,
+      "syncIndex": 48,
+      "position": 49,
+      "text": "아니-고- 호-미.",
+      "beforeTime": null,
+      "afterTime": 390.654,
+      "saved": true
+    },
+    {
+      "at": 1794517055531,
+      "action": "마커 추가",
+      "paragraphIndex": 123,
+      "syncIndex": 51,
+      "position": 52,
+      "text": "냐-띠·믿따- 짜, 사브라흐마짜-리노- 짜",
+      "beforeTime": null,
+      "afterTime": 413.55,
+      "saved": true
+    },
+    {
+      "at": 1794517058815,
+      "action": "마커 삭제",
+      "paragraphIndex": 125,
+      "syncIndex": 52,
+      "position": 53,
+      "text": "아웨-라- 혼뚜, 아뱌-빳자- 혼뚜,",
+      "beforeTime": 418.16,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794517073300,
+      "action": "마커 추가",
+      "paragraphIndex": 127,
+      "syncIndex": 53,
+      "position": 54,
+      "text": "아니-가- 혼뚜, 수키- 앋따-낭 빠리하란뚜.",
+      "beforeTime": null,
+      "afterTime": 433.725,
+      "saved": true
+    },
+    {
+      "at": 1794517107282,
+      "action": "마커 추가",
+      "paragraphIndex": 134,
+      "syncIndex": 56,
+      "position": 57,
+      "text": "아니-가- 혼뚜, 수키- 앋따-낭 빠리하란뚜.",
+      "beforeTime": null,
+      "afterTime": 467.934,
+      "saved": true
+    },
+    {
+      "at": 1794517128308,
+      "action": "마커 추가",
+      "paragraphIndex": 139,
+      "syncIndex": 58,
+      "position": 59,
+      "text": "삽베- 빅쿠·사-마네-라- 짜,",
+      "beforeTime": null,
+      "afterTime": 487.275,
+      "saved": true
+    },
+    {
+      "at": 1794517150602,
+      "action": "마커 추가",
+      "paragraphIndex": 145,
+      "syncIndex": 61,
+      "position": 62,
+      "text": "아니-가- 혼뚜, 수키- 앋따-낭 빠리하란뚜.",
+      "beforeTime": null,
+      "afterTime": 511.18,
+      "saved": true
+    },
+    {
+      "at": 1794517174104,
+      "action": "마커 추가",
+      "paragraphIndex": 150,
+      "syncIndex": 63,
+      "position": 64,
+      "text": "아웨-라- 혼뚜, 아뱌-빳자- 혼뚜,",
+      "beforeTime": null,
+      "afterTime": 533.243,
+      "saved": true
+    },
+    {
+      "at": 1794517184025,
+      "action": "마커 추가",
+      "paragraphIndex": 152,
+      "syncIndex": 64,
+      "position": 65,
+      "text": "아니-가- 혼뚜, 수키- 앋따-낭 빠리하란뚜.",
+      "beforeTime": null,
+      "afterTime": 543.371,
+      "saved": true
+    },
+    {
+      "at": 1794517188734,
+      "action": "마커 삭제",
+      "paragraphIndex": 155,
+      "syncIndex": 65,
+      "position": 66,
+      "text": "암하-깡 아-락카·데-와따-,",
+      "beforeTime": 548.68,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794517197105,
+      "action": "마커 삭제",
+      "paragraphIndex": 157,
+      "syncIndex": 66,
+      "position": 67,
+      "text": "이마스밍 위하-레-, 이마스밍 아-와-세-,",
+      "beforeTime": 560.5,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794517257941,
+      "action": "마커 추가",
+      "paragraphIndex": 168,
+      "syncIndex": 71,
+      "position": 72,
+      "text": "삽베- 부-따-, 삽베- 뿍갈라-,",
+      "beforeTime": null,
+      "afterTime": 617.981,
+      "saved": true
+    },
+    {
+      "at": 1794517262061,
+      "action": "마커 삭제",
+      "paragraphIndex": 174,
+      "syncIndex": 74,
+      "position": 75,
+      "text": "삽베- 아리야-, 삽베- 아나리야-,",
+      "beforeTime": 644.12,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794517263636,
+      "action": "마커 삭제",
+      "paragraphIndex": 170,
+      "syncIndex": 72,
+      "position": 73,
+      "text": "삽베- 앋따바-와·빠리야-빤나-,",
+      "beforeTime": 622.66,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794517267163,
+      "action": "마커 추가",
+      "paragraphIndex": 170,
+      "syncIndex": 72,
+      "position": 73,
+      "text": "삽베- 앋따바-와·빠리야-빤나-,",
+      "beforeTime": null,
+      "afterTime": 626.705,
+      "saved": true
+    },
+    {
+      "at": 1794517284586,
+      "action": "마커 추가",
+      "paragraphIndex": 174,
+      "syncIndex": 74,
+      "position": 75,
+      "text": "삽베- 아리야-, 삽베- 아나리야-,",
+      "beforeTime": null,
+      "afterTime": 643.853,
+      "saved": true
+    },
+    {
+      "at": 1794517293250,
+      "action": "마커 추가",
+      "paragraphIndex": 176,
+      "syncIndex": 75,
+      "position": 76,
+      "text": "삽베- 데-와-, 삽베- 마눗싸-,",
+      "beforeTime": null,
+      "afterTime": 653.067,
+      "saved": true
+    },
+    {
+      "at": 1794517298176,
+      "action": "마커 삭제",
+      "paragraphIndex": 178,
+      "syncIndex": 76,
+      "position": 77,
+      "text": "삽베- 위니빠-띠까-",
+      "beforeTime": 658.2,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794517338392,
+      "action": "마커 추가",
+      "paragraphIndex": 186,
+      "syncIndex": 80,
+      "position": 81,
+      "text": "야타-랃다·삼빧띠또- 마-위갓찬뚜.",
+      "beforeTime": null,
+      "afterTime": 698.244,
+      "saved": true
+    },
+    {
+      "at": 1794517345809,
+      "action": "마커 삭제",
+      "paragraphIndex": 188,
+      "syncIndex": 81,
+      "position": 82,
+      "text": "깜맛싸까-.",
+      "beforeTime": 703.84,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794517351660,
+      "action": "마커 추가",
+      "paragraphIndex": 188,
+      "syncIndex": 81,
+      "position": 82,
+      "text": "깜맛싸까-.",
+      "beforeTime": null,
+      "afterTime": 707.144,
+      "saved": true
+    },
+    {
+      "at": 1794517355283,
+      "action": "마커 삭제",
+      "paragraphIndex": 188,
+      "syncIndex": 81,
+      "position": 82,
+      "text": "깜맛싸까-.",
+      "beforeTime": 707.144,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794517357075,
+      "action": "마커 추가",
+      "paragraphIndex": 188,
+      "syncIndex": 81,
+      "position": 82,
+      "text": "깜맛싸까-.",
+      "beforeTime": null,
+      "afterTime": 705.733,
+      "saved": true
+    },
+    {
+      "at": 1794517362055,
+      "action": "마커 삭제",
+      "paragraphIndex": 188,
+      "syncIndex": 81,
+      "position": 82,
+      "text": "깜맛싸까-.",
+      "beforeTime": 705.733,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794517365049,
+      "action": "마커 추가",
+      "paragraphIndex": 188,
+      "syncIndex": 81,
+      "position": 82,
+      "text": "깜맛싸까-.",
+      "beforeTime": null,
+      "afterTime": 705.989,
+      "saved": true
+    },
+    {
+      "at": 1794517370794,
+      "action": "마커 삭제",
+      "paragraphIndex": 188,
+      "syncIndex": 81,
+      "position": 82,
+      "text": "깜맛싸까-.",
+      "beforeTime": 705.989,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794517372609,
+      "action": "마커 추가",
+      "paragraphIndex": 188,
+      "syncIndex": 81,
+      "position": 82,
+      "text": "깜맛싸까-.",
+      "beforeTime": null,
+      "afterTime": 706.771,
+      "saved": true
+    },
+    {
+      "at": 1794574020691,
+      "action": "마커 추가",
+      "paragraphIndex": 230,
+      "syncIndex": 101,
+      "position": 102,
+      "text": "욷당 야-와 바왁가- 짜,",
+      "beforeTime": null,
+      "afterTime": 860.844,
+      "saved": true
+    },
+    {
+      "at": 1794574028845,
+      "action": "마커 삭제",
+      "paragraphIndex": 227,
+      "syncIndex": 100,
+      "position": 101,
+      "text": "깜맛싸까-.",
+      "beforeTime": 858.85,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794574030201,
+      "action": "마커 추가",
+      "paragraphIndex": 227,
+      "syncIndex": 100,
+      "position": 101,
+      "text": "깜맛싸까-.",
+      "beforeTime": null,
+      "afterTime": 858.93,
+      "saved": true
+    },
+    {
+      "at": 1794574033254,
+      "action": "마커 삭제",
+      "paragraphIndex": 227,
+      "syncIndex": 100,
+      "position": 101,
+      "text": "깜맛싸까-.",
+      "beforeTime": 858.93,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794574034251,
+      "action": "마커 추가",
+      "paragraphIndex": 227,
+      "syncIndex": 100,
+      "position": 101,
+      "text": "깜맛싸까-.",
+      "beforeTime": null,
+      "afterTime": 859.186,
+      "saved": true
+    },
+    {
+      "at": 1794574036788,
+      "action": "마커 삭제",
+      "paragraphIndex": 227,
+      "syncIndex": 100,
+      "position": 101,
+      "text": "깜맛싸까-.",
+      "beforeTime": 859.186,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794574038166,
+      "action": "마커 추가",
+      "paragraphIndex": 227,
+      "syncIndex": 100,
+      "position": 101,
+      "text": "깜맛싸까-.",
+      "beforeTime": null,
+      "afterTime": 859.53,
+      "saved": true
+    },
+    {
+      "at": 1794574038925,
+      "action": "마커 삭제",
+      "paragraphIndex": 227,
+      "syncIndex": 100,
+      "position": 101,
+      "text": "깜맛싸까-.",
+      "beforeTime": 859.53,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794574039758,
+      "action": "마커 삭제",
+      "paragraphIndex": 227,
+      "syncIndex": 100,
+      "position": 101,
+      "text": "깜맛싸까-.",
+      "beforeTime": 860.844,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794574040434,
+      "action": "마커 추가",
+      "paragraphIndex": 227,
+      "syncIndex": 100,
+      "position": 101,
+      "text": "깜맛싸까-.",
+      "beforeTime": null,
+      "afterTime": 859.53,
+      "saved": true
+    },
+    {
+      "at": 1794574260263,
+      "action": "마커 추가",
+      "paragraphIndex": 288,
+      "syncIndex": 127,
+      "position": 128,
+      "text": "담망 뿌-제-미.",
+      "beforeTime": null,
+      "afterTime": 1024.966,
+      "saved": true
+    },
+    {
+      "at": 1794574270140,
+      "action": "마커 추가",
+      "paragraphIndex": 290,
+      "syncIndex": 128,
+      "position": 129,
+      "text": "상강 뿌-제-미.",
+      "beforeTime": null,
+      "afterTime": 1033.777,
+      "saved": true
+    },
+    {
+      "at": 1794574333113,
+      "action": "마커 삭제",
+      "paragraphIndex": 288,
+      "syncIndex": 127,
+      "position": 128,
+      "text": "담망 뿌-제-미.",
+      "beforeTime": 1024.966,
+      "afterTime": null,
+      "saved": true
+    },
+    {
+      "at": 1794574340286,
+      "action": "마커 삭제",
+      "paragraphIndex": 288,
+      "syncIndex": 127,
+      "position": 128,
+      "text": "담망 뿌-제-미.",
+      "beforeTime": 1033.777,
+      "afterTime": null,
+      "saved": true
+    }
+  ],
+  "undoHistory": [],
+  "createdAt": 1793627813795,
+  "updatedAt": 1794657173388,
+  "completedAt": 1793627813795,
+  "autoSyncRecordedAt": 1793627813795,
+  "lastEditedParagraphIndex": 290,
+  "lastEditedSyncIndex": 124,
+  "sentenceCount": 125,
+  "exportFormat": "buddhamagga-sentence-sync-v1",
+  "exportedAt": "2026-11-14T11:52:53.388Z"
+}
