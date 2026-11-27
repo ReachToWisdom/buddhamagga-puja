@@ -26,8 +26,8 @@
       "unassigned": false
     },
     {
-      "time": 12.6,
-      "source": "rms-silence-gap",
+      "time": 12.095,
+      "source": "manual",
       "syncIndex": 1,
       "paragraphIndex": 4,
       "fragmentIndex": 0,
@@ -35,8 +35,8 @@
       "unassigned": false
     },
     {
-      "time": 21.18,
-      "source": "rms-silence-gap",
+      "time": 20.636,
+      "source": "manual",
       "syncIndex": 2,
       "paragraphIndex": 6,
       "fragmentIndex": 0,
@@ -44,8 +44,8 @@
       "unassigned": false
     },
     {
-      "time": 26.486,
-      "source": "manual-insert",
+      "time": 25.989,
+      "source": "manual",
       "syncIndex": 3,
       "paragraphIndex": 8,
       "fragmentIndex": 0,
@@ -53,8 +53,8 @@
       "unassigned": false
     },
     {
-      "time": 35.51,
-      "source": "manual-insert",
+      "time": 35.261,
+      "source": "manual",
       "syncIndex": 4,
       "paragraphIndex": 10,
       "fragmentIndex": 0,
@@ -62,8 +62,8 @@
       "unassigned": false
     },
     {
-      "time": 40.3,
-      "source": "rms-silence-gap",
+      "time": 39.875,
+      "source": "manual",
       "syncIndex": 5,
       "paragraphIndex": 12,
       "fragmentIndex": 0,
@@ -71,8 +71,8 @@
       "unassigned": false
     },
     {
-      "time": 49.7,
-      "source": "rms-silence-gap",
+      "time": 48.884,
+      "source": "manual",
       "syncIndex": 6,
       "paragraphIndex": 16,
       "fragmentIndex": 0,
@@ -80,8 +80,8 @@
       "unassigned": false
     },
     {
-      "time": 60.1,
-      "source": "rms-silence-gap",
+      "time": 59.319,
+      "source": "manual",
       "syncIndex": 7,
       "paragraphIndex": 18,
       "fragmentIndex": 0,
@@ -89,8 +89,8 @@
       "unassigned": false
     },
     {
-      "time": 66.472,
-      "source": "manual-insert",
+      "time": 65.93,
+      "source": "manual",
       "syncIndex": 8,
       "paragraphIndex": 20,
       "fragmentIndex": 0,
@@ -98,8 +98,8 @@
       "unassigned": false
     },
     {
-      "time": 70.808,
-      "source": "manual-insert",
+      "time": 70.427,
+      "source": "manual",
       "syncIndex": 9,
       "paragraphIndex": 22,
       "fragmentIndex": 0,
@@ -107,8 +107,8 @@
       "unassigned": false
     },
     {
-      "time": 79.04,
-      "source": "rms-silence-gap",
+      "time": 78.413,
+      "source": "manual",
       "syncIndex": 10,
       "paragraphIndex": 24,
       "fragmentIndex": 0,
@@ -116,8 +116,8 @@
       "unassigned": false
     },
     {
-      "time": 85.236,
-      "source": "manual-insert",
+      "time": 84.614,
+      "source": "manual",
       "syncIndex": 11,
       "paragraphIndex": 26,
       "fragmentIndex": 0,
@@ -125,8 +125,8 @@
       "unassigned": false
     },
     {
-      "time": 90.32,
-      "source": "rms-silence-gap",
+      "time": 89.696,
+      "source": "manual",
       "syncIndex": 12,
       "paragraphIndex": 28,
       "fragmentIndex": 0,
@@ -134,8 +134,8 @@
       "unassigned": false
     },
     {
-      "time": 98.04,
-      "source": "rms-silence-gap",
+      "time": 97.352,
+      "source": "manual",
       "syncIndex": 13,
       "paragraphIndex": 30,
       "fragmentIndex": 0,
@@ -143,8 +143,8 @@
       "unassigned": false
     },
     {
-      "time": 105.18,
-      "source": "rms-silence-gap",
+      "time": 104.511,
+      "source": "manual",
       "syncIndex": 14,
       "paragraphIndex": 32,
       "fragmentIndex": 0,
@@ -152,8 +152,8 @@
       "unassigned": false
     },
     {
-      "time": 112.331,
-      "source": "manual-insert",
+      "time": 111.992,
+      "source": "manual",
       "syncIndex": 15,
       "paragraphIndex": 34,
       "fragmentIndex": 0,
@@ -161,8 +161,8 @@
       "unassigned": false
     },
     {
-      "time": 117.5,
-      "source": "rms-silence-gap",
+      "time": 116.723,
+      "source": "manual",
       "syncIndex": 16,
       "paragraphIndex": 38,
       "fragmentIndex": 0,
@@ -170,8 +170,8 @@
       "unassigned": false
     },
     {
-      "time": 127.847,
-      "source": "manual-insert",
+      "time": 127.246,
+      "source": "manual",
       "syncIndex": 17,
       "paragraphIndex": 40,
       "fragmentIndex": 0,
@@ -179,8 +179,8 @@
       "unassigned": false
     },
     {
-      "time": 136.703,
-      "source": "manual-insert",
+      "time": 136.102,
+      "source": "manual",
       "syncIndex": 18,
       "paragraphIndex": 42,
       "fragmentIndex": 0,
@@ -188,8 +188,8 @@
       "unassigned": false
     },
     {
-      "time": 142.399,
-      "source": "manual-insert",
+      "time": 141.857,
+      "source": "manual",
       "syncIndex": 19,
       "paragraphIndex": 44,
       "fragmentIndex": 0,
@@ -197,8 +197,8 @@
       "unassigned": false
     },
     {
-      "time": 151.693,
-      "source": "manual-insert",
+      "time": 151.246,
+      "source": "manual",
       "syncIndex": 20,
       "paragraphIndex": 46,
       "fragmentIndex": 0,
@@ -206,8 +206,8 @@
       "unassigned": false
     },
     {
-      "time": 156.205,
-      "source": "manual-insert",
+      "time": 155.714,
+      "source": "manual",
       "syncIndex": 21,
       "paragraphIndex": 48,
       "fragmentIndex": 0,
@@ -215,8 +215,8 @@
       "unassigned": false
     },
     {
-      "time": 159.167,
-      "source": "manual-insert",
+      "time": 158.896,
+      "source": "manual",
       "syncIndex": 22,
       "paragraphIndex": 50,
       "fragmentIndex": 0,
@@ -224,8 +224,8 @@
       "unassigned": false
     },
     {
-      "time": 169.295,
-      "source": "manual-insert",
+      "time": 168.842,
+      "source": "manual",
       "syncIndex": 23,
       "paragraphIndex": 54,
       "fragmentIndex": 0,
@@ -233,8 +233,8 @@
       "unassigned": false
     },
     {
-      "time": 172.834,
-      "source": "manual-insert",
+      "time": 172.556,
+      "source": "manual",
       "syncIndex": 24,
       "paragraphIndex": 56,
       "fragmentIndex": 0,
@@ -242,8 +242,8 @@
       "unassigned": false
     },
     {
-      "time": 184.322,
-      "source": "manual-insert",
+      "time": 183.869,
+      "source": "manual",
       "syncIndex": 25,
       "paragraphIndex": 58,
       "fragmentIndex": 0,
@@ -251,8 +251,8 @@
       "unassigned": false
     },
     {
-      "time": 192.841,
-      "source": "manual-insert",
+      "time": 192.403,
+      "source": "manual",
       "syncIndex": 26,
       "paragraphIndex": 60,
       "fragmentIndex": 0,
@@ -260,8 +260,8 @@
       "unassigned": false
     },
     {
-      "time": 199.68,
-      "source": "rms-silence-gap",
+      "time": 199.24,
+      "source": "manual",
       "syncIndex": 27,
       "paragraphIndex": 62,
       "fragmentIndex": 0,
@@ -269,8 +269,8 @@
       "unassigned": false
     },
     {
-      "time": 208.41,
-      "source": "manual-insert",
+      "time": 207.745,
+      "source": "manual",
       "syncIndex": 28,
       "paragraphIndex": 67,
       "fragmentIndex": 0,
@@ -278,8 +278,8 @@
       "unassigned": false
     },
     {
-      "time": 220.556,
-      "source": "manual-insert",
+      "time": 219.964,
+      "source": "manual",
       "syncIndex": 29,
       "paragraphIndex": 69,
       "fragmentIndex": 0,
@@ -287,8 +287,8 @@
       "unassigned": false
     },
     {
-      "time": 232.702,
-      "source": "manual-insert",
+      "time": 232.066,
+      "source": "manual",
       "syncIndex": 30,
       "paragraphIndex": 71,
       "fragmentIndex": 0,
@@ -296,8 +296,8 @@
       "unassigned": false
     },
     {
-      "time": 244.943,
-      "source": "manual-insert",
+      "time": 244.227,
+      "source": "manual",
       "syncIndex": 31,
       "paragraphIndex": 75,
       "fragmentIndex": 0,
@@ -305,8 +305,8 @@
       "unassigned": false
     },
     {
-      "time": 250.464,
-      "source": "manual-insert",
+      "time": 250.018,
+      "source": "manual",
       "syncIndex": 32,
       "paragraphIndex": 78,
       "fragmentIndex": 0,
@@ -314,8 +314,8 @@
       "unassigned": false
     },
     {
-      "time": 256.212,
-      "source": "manual-insert",
+      "time": 256.007,
+      "source": "manual",
       "syncIndex": 33,
       "paragraphIndex": 81,
       "fragmentIndex": 0,
@@ -323,8 +323,8 @@
       "unassigned": false
     },
     {
-      "time": 262.24,
-      "source": "rms-silence-gap",
+      "time": 261.652,
+      "source": "manual",
       "syncIndex": 34,
       "paragraphIndex": 84,
       "fragmentIndex": 0,
@@ -332,8 +332,8 @@
       "unassigned": false
     },
     {
-      "time": 270.157,
-      "source": "manual-insert",
+      "time": 269.689,
+      "source": "manual",
       "syncIndex": 35,
       "paragraphIndex": 86,
       "fragmentIndex": 0,
@@ -341,8 +341,8 @@
       "unassigned": false
     },
     {
-      "time": 278.011,
-      "source": "manual-insert",
+      "time": 277.44,
+      "source": "manual",
       "syncIndex": 36,
       "paragraphIndex": 88,
       "fragmentIndex": 0,
@@ -350,8 +350,8 @@
       "unassigned": false
     },
     {
-      "time": 286.435,
-      "source": "manual-insert",
+      "time": 285.886,
+      "source": "manual",
       "syncIndex": 37,
       "paragraphIndex": 90,
       "fragmentIndex": 0,
@@ -359,8 +359,8 @@
       "unassigned": false
     },
     {
-      "time": 294.238,
-      "source": "manual-insert",
+      "time": 293.754,
+      "source": "manual",
       "syncIndex": 38,
       "paragraphIndex": 92,
       "fragmentIndex": 0,
@@ -368,8 +368,8 @@
       "unassigned": false
     },
     {
-      "time": 302.091,
-      "source": "manual-insert",
+      "time": 301.703,
+      "source": "manual",
       "syncIndex": 39,
       "paragraphIndex": 94,
       "fragmentIndex": 0,
@@ -377,8 +377,8 @@
       "unassigned": false
     },
     {
-      "time": 310.603,
-      "source": "manual-insert",
+      "time": 309.893,
+      "source": "manual",
       "syncIndex": 40,
       "paragraphIndex": 97,
       "fragmentIndex": 0,
@@ -386,8 +386,8 @@
       "unassigned": false
     },
     {
-      "time": 320.724,
-      "source": "manual-insert",
+      "time": 320.27,
+      "source": "manual",
       "syncIndex": 41,
       "paragraphIndex": 100,
       "fragmentIndex": 0,
@@ -395,8 +395,8 @@
       "unassigned": false
     },
     {
-      "time": 330.771,
-      "source": "manual-insert",
+      "time": 330.208,
+      "source": "manual",
       "syncIndex": 42,
       "paragraphIndex": 103,
       "fragmentIndex": 0,
@@ -404,8 +404,8 @@
       "unassigned": false
     },
     {
-      "time": 340.855,
-      "source": "manual-insert",
+      "time": 340.058,
+      "source": "manual",
       "syncIndex": 43,
       "paragraphIndex": 106,
       "fragmentIndex": 0,
@@ -413,8 +413,8 @@
       "unassigned": false
     },
     {
-      "time": 350.859,
-      "source": "manual-insert",
+      "time": 350.405,
+      "source": "manual",
       "syncIndex": 44,
       "paragraphIndex": 109,
       "fragmentIndex": 0,
@@ -422,8 +422,8 @@
       "unassigned": false
     },
     {
-      "time": 364.541,
-      "source": "manual-insert",
+      "time": 364.233,
+      "source": "manual",
       "syncIndex": 45,
       "paragraphIndex": 112,
       "fragmentIndex": 0,
@@ -431,8 +431,8 @@
       "unassigned": false
     },
     {
-      "time": 374.852,
-      "source": "manual-insert",
+      "time": 374.376,
+      "source": "manual",
       "syncIndex": 46,
       "paragraphIndex": 115,
       "fragmentIndex": 0,
@@ -440,8 +440,8 @@
       "unassigned": false
     },
     {
-      "time": 386.413,
-      "source": "manual-insert",
+      "time": 386.062,
+      "source": "manual",
       "syncIndex": 47,
       "paragraphIndex": 115,
       "fragmentIndex": 1,
@@ -449,8 +449,8 @@
       "unassigned": false
     },
     {
-      "time": 395.488,
-      "source": "manual-insert",
+      "time": 395.246,
+      "source": "manual",
       "syncIndex": 48,
       "paragraphIndex": 115,
       "fragmentIndex": 2,
@@ -458,8 +458,8 @@
       "unassigned": false
     },
     {
-      "time": 401.543,
-      "source": "manual-insert",
+      "time": 401.213,
+      "source": "manual",
       "syncIndex": 49,
       "paragraphIndex": 118,
       "fragmentIndex": 0,
@@ -467,8 +467,8 @@
       "unassigned": false
     },
     {
-      "time": 410.552,
-      "source": "manual-insert",
+      "time": 410.34,
+      "source": "manual",
       "syncIndex": 50,
       "paragraphIndex": 118,
       "fragmentIndex": 1,
@@ -476,8 +476,8 @@
       "unassigned": false
     },
     {
-      "time": 413.733,
-      "source": "manual-insert",
+      "time": 413.353,
+      "source": "manual",
       "syncIndex": 51,
       "paragraphIndex": 121,
       "fragmentIndex": 0,
@@ -485,8 +485,8 @@
       "unassigned": false
     },
     {
-      "time": 428.775,
-      "source": "manual-insert",
+      "time": 427.832,
+      "source": "manual",
       "syncIndex": 52,
       "paragraphIndex": 125,
       "fragmentIndex": 0,
@@ -494,8 +494,8 @@
       "unassigned": false
     },
     {
-      "time": 440.49,
-      "source": "manual-insert",
+      "time": 440.139,
+      "source": "manual",
       "syncIndex": 53,
       "paragraphIndex": 127,
       "fragmentIndex": 0,
@@ -503,8 +503,8 @@
       "unassigned": false
     },
     {
-      "time": 454.611,
-      "source": "manual-insert",
+      "time": 454.055,
+      "source": "manual",
       "syncIndex": 54,
       "paragraphIndex": 130,
       "fragmentIndex": 0,
@@ -512,8 +512,8 @@
       "unassigned": false
     },
     {
-      "time": 463.517,
-      "source": "manual-insert",
+      "time": 463.349,
+      "source": "manual",
       "syncIndex": 55,
       "paragraphIndex": 132,
       "fragmentIndex": 0,
@@ -521,8 +521,8 @@
       "unassigned": false
     },
     {
-      "time": 473.645,
-      "source": "manual-insert",
+      "time": 473.082,
+      "source": "manual",
       "syncIndex": 56,
       "paragraphIndex": 134,
       "fragmentIndex": 0,
@@ -530,8 +530,8 @@
       "unassigned": false
     },
     {
-      "time": 483.781,
-      "source": "manual-insert",
+      "time": 483.4,
+      "source": "manual",
       "syncIndex": 57,
       "paragraphIndex": 136,
       "fragmentIndex": 0,
@@ -539,8 +539,8 @@
       "unassigned": false
     },
     {
-      "time": 497.901,
-      "source": "manual-insert",
+      "time": 497.287,
+      "source": "manual",
       "syncIndex": 58,
       "paragraphIndex": 139,
       "fragmentIndex": 0,
@@ -548,8 +548,8 @@
       "unassigned": false
     },
     {
-      "time": 507.898,
-      "source": "manual-insert",
+      "time": 507.43,
+      "source": "manual",
       "syncIndex": 59,
       "paragraphIndex": 141,
       "fragmentIndex": 0,
@@ -557,8 +557,8 @@
       "unassigned": false
     },
     {
-      "time": 517.77,
-      "source": "manual-insert",
+      "time": 517.426,
+      "source": "manual",
       "syncIndex": 60,
       "paragraphIndex": 143,
       "fragmentIndex": 0,
@@ -566,8 +566,8 @@
       "unassigned": false
     },
     {
-      "time": 531.89,
-      "source": "manual-insert",
+      "time": 531.283,
+      "source": "manual",
       "syncIndex": 61,
       "paragraphIndex": 146,
       "fragmentIndex": 0,
@@ -575,8 +575,8 @@
       "unassigned": false
     },
     {
-      "time": 537.287,
-      "source": "manual-insert",
+      "time": 536.863,
+      "source": "manual",
       "syncIndex": 62,
       "paragraphIndex": 148,
       "fragmentIndex": 0,
@@ -584,8 +584,8 @@
       "unassigned": false
     },
     {
-      "time": 544.088,
-      "source": "manual-insert",
+      "time": 543.525,
+      "source": "manual",
       "syncIndex": 63,
       "paragraphIndex": 150,
       "fragmentIndex": 0,
@@ -593,8 +593,8 @@
       "unassigned": false
     },
     {
-      "time": 551.1,
-      "source": "manual-insert",
+      "time": 550.595,
+      "source": "manual",
       "syncIndex": 64,
       "paragraphIndex": 152,
       "fragmentIndex": 0,
@@ -602,8 +602,8 @@
       "unassigned": false
     },
     {
-      "time": 561.104,
-      "source": "manual-insert",
+      "time": 560.658,
+      "source": "manual",
       "syncIndex": 65,
       "paragraphIndex": 154,
       "fragmentIndex": 0,
@@ -611,8 +611,8 @@
       "unassigned": false
     },
     {
-      "time": 575.049,
-      "source": "manual-insert",
+      "time": 574.369,
+      "source": "manual",
       "syncIndex": 66,
       "paragraphIndex": 157,
       "fragmentIndex": 0,
@@ -620,8 +620,8 @@
       "unassigned": false
     },
     {
-      "time": 583.254,
-      "source": "manual-insert",
+      "time": 582.786,
+      "source": "manual",
       "syncIndex": 67,
       "paragraphIndex": 159,
       "fragmentIndex": 0,
@@ -629,8 +629,8 @@
       "unassigned": false
     },
     {
-      "time": 593.294,
-      "source": "manual-insert",
+      "time": 592.994,
+      "source": "manual",
       "syncIndex": 68,
       "paragraphIndex": 161,
       "fragmentIndex": 0,
@@ -638,8 +638,8 @@
       "unassigned": false
     },
     {
-      "time": 607.159,
-      "source": "manual-insert",
+      "time": 606.588,
+      "source": "manual",
       "syncIndex": 69,
       "paragraphIndex": 164,
       "fragmentIndex": 0,
@@ -647,8 +647,8 @@
       "unassigned": false
     },
     {
-      "time": 614.98,
-      "source": "rms-silence-gap",
+      "time": 614.42,
+      "source": "manual",
       "syncIndex": 70,
       "paragraphIndex": 166,
       "fragmentIndex": 0,
@@ -656,8 +656,8 @@
       "unassigned": false
     },
     {
-      "time": 624.834,
-      "source": "manual-insert",
+      "time": 624.336,
+      "source": "manual",
       "syncIndex": 71,
       "paragraphIndex": 168,
       "fragmentIndex": 0,
@@ -665,8 +665,8 @@
       "unassigned": false
     },
     {
-      "time": 634.611,
-      "source": "manual-insert",
+      "time": 634.128,
+      "source": "manual",
       "syncIndex": 72,
       "paragraphIndex": 170,
       "fragmentIndex": 0,
@@ -674,8 +674,8 @@
       "unassigned": false
     },
     {
-      "time": 644.877,
-      "source": "manual-insert",
+      "time": 644.271,
+      "source": "manual",
       "syncIndex": 73,
       "paragraphIndex": 172,
       "fragmentIndex": 0,
@@ -683,8 +683,8 @@
       "unassigned": false
     },
     {
-      "time": 658.998,
-      "source": "manual-insert",
+      "time": 658.421,
+      "source": "manual",
       "syncIndex": 74,
       "paragraphIndex": 175,
       "fragmentIndex": 0,
@@ -692,8 +692,8 @@
       "unassigned": false
     },
     {
-      "time": 667.861,
-      "source": "manual-insert",
+      "time": 667.394,
+      "source": "manual",
       "syncIndex": 75,
       "paragraphIndex": 177,
       "fragmentIndex": 0,
@@ -701,8 +701,8 @@
       "unassigned": false
     },
     {
-      "time": 676.848,
-      "source": "manual-insert",
+      "time": 676.162,
+      "source": "manual",
       "syncIndex": 76,
       "paragraphIndex": 179,
       "fragmentIndex": 0,
@@ -710,8 +710,8 @@
       "unassigned": false
     },
     {
-      "time": 685.053,
-      "source": "manual-insert",
+      "time": 684.637,
+      "source": "manual",
       "syncIndex": 77,
       "paragraphIndex": 181,
       "fragmentIndex": 0,
@@ -719,8 +719,8 @@
       "unassigned": false
     },
     {
-      "time": 693.996,
-      "source": "manual-insert",
+      "time": 693.433,
+      "source": "manual",
       "syncIndex": 78,
       "paragraphIndex": 183,
       "fragmentIndex": 0,
@@ -728,8 +728,8 @@
       "unassigned": false
     },
     {
-      "time": 703.035,
-      "source": "manual-insert",
+      "time": 702.471,
+      "source": "manual",
       "syncIndex": 79,
       "paragraphIndex": 185,
       "fragmentIndex": 0,
@@ -737,8 +737,8 @@
       "unassigned": false
     },
     {
-      "time": 712.373,
-      "source": "manual-insert",
+      "time": 711.831,
+      "source": "manual",
       "syncIndex": 80,
       "paragraphIndex": 187,
       "fragmentIndex": 0,
@@ -746,8 +746,8 @@
       "unassigned": false
     },
     {
-      "time": 718.559,
-      "source": "manual-insert",
+      "time": 717.791,
+      "source": "manual",
       "syncIndex": 81,
       "paragraphIndex": 189,
       "fragmentIndex": 0,
@@ -755,8 +755,8 @@
       "unassigned": false
     },
     {
-      "time": 729.089,
-      "source": "manual-insert",
+      "time": 728.519,
+      "source": "manual",
       "syncIndex": 82,
       "paragraphIndex": 191,
       "fragmentIndex": 0,
@@ -764,8 +764,8 @@
       "unassigned": false
     },
     {
-      "time": 743.298,
-      "source": "manual-insert",
+      "time": 742.698,
+      "source": "manual",
       "syncIndex": 83,
       "paragraphIndex": 193,
       "fragmentIndex": 0,
@@ -773,8 +773,8 @@
       "unassigned": false
     },
     {
-      "time": 748.117,
-      "source": "manual-insert",
+      "time": 747.488,
+      "source": "manual",
       "syncIndex": 84,
       "paragraphIndex": 195,
       "fragmentIndex": 0,
@@ -782,8 +782,8 @@
       "unassigned": false
     },
     {
-      "time": 756.694,
-      "source": "manual-insert",
+      "time": 756.314,
+      "source": "manual",
       "syncIndex": 85,
       "paragraphIndex": 197,
       "fragmentIndex": 0,
@@ -791,8 +791,8 @@
       "unassigned": false
     },
     {
-      "time": 760.665,
-      "source": "manual-insert",
+      "time": 760.226,
+      "source": "manual",
       "syncIndex": 86,
       "paragraphIndex": 200,
       "fragmentIndex": 0,
@@ -800,8 +800,8 @@
       "unassigned": false
     },
     {
-      "time": 771.546,
-      "source": "manual-insert",
+      "time": 771.137,
+      "source": "manual",
       "syncIndex": 87,
       "paragraphIndex": 202,
       "fragmentIndex": 0,
@@ -809,8 +809,8 @@
       "unassigned": false
     },
     {
-      "time": 781.849,
-      "source": "manual-insert",
+      "time": 781.543,
+      "source": "manual",
       "syncIndex": 88,
       "paragraphIndex": 204,
       "fragmentIndex": 0,
@@ -818,8 +818,8 @@
       "unassigned": false
     },
     {
-      "time": 787.071,
-      "source": "manual-insert",
+      "time": 786.742,
+      "source": "manual",
       "syncIndex": 89,
       "paragraphIndex": 206,
       "fragmentIndex": 0,
@@ -827,8 +827,8 @@
       "unassigned": false
     },
     {
-      "time": 792.423,
-      "source": "manual-insert",
+      "time": 792.058,
+      "source": "manual",
       "syncIndex": 90,
       "paragraphIndex": 208,
       "fragmentIndex": 0,
@@ -836,8 +836,8 @@
       "unassigned": false
     },
     {
-      "time": 797.637,
-      "source": "manual-insert",
+      "time": 797.177,
+      "source": "manual",
       "syncIndex": 91,
       "paragraphIndex": 210,
       "fragmentIndex": 0,
@@ -845,8 +845,8 @@
       "unassigned": false
     },
     {
-      "time": 802.99,
-      "source": "manual-insert",
+      "time": 802.493,
+      "source": "manual",
       "syncIndex": 92,
       "paragraphIndex": 212,
       "fragmentIndex": 0,
@@ -854,8 +854,8 @@
       "unassigned": false
     },
     {
-      "time": 814.354,
-      "source": "manual-insert",
+      "time": 813.93,
+      "source": "manual",
       "syncIndex": 93,
       "paragraphIndex": 214,
       "fragmentIndex": 0,
@@ -863,8 +863,8 @@
       "unassigned": false
     },
     {
-      "time": 823.034,
-      "source": "manual-insert",
+      "time": 822.756,
+      "source": "manual",
       "syncIndex": 94,
       "paragraphIndex": 216,
       "fragmentIndex": 0,
@@ -872,8 +872,8 @@
       "unassigned": false
     },
     {
-      "time": 831.941,
-      "source": "manual-insert",
+      "time": 831.465,
+      "source": "manual",
       "syncIndex": 95,
       "paragraphIndex": 218,
       "fragmentIndex": 0,
@@ -881,8 +881,8 @@
       "unassigned": false
     },
     {
-      "time": 840.138,
-      "source": "manual-insert",
+      "time": 839.677,
+      "source": "manual",
       "syncIndex": 96,
       "paragraphIndex": 220,
       "fragmentIndex": 0,
@@ -890,8 +890,8 @@
       "unassigned": false
     },
     {
-      "time": 848.694,
-      "source": "manual-insert",
+      "time": 848.364,
+      "source": "manual",
       "syncIndex": 97,
       "paragraphIndex": 222,
       "fragmentIndex": 0,
@@ -899,8 +899,8 @@
       "unassigned": false
     },
     {
-      "time": 857.637,
-      "source": "manual-insert",
+      "time": 857.337,
+      "source": "manual",
       "syncIndex": 98,
       "paragraphIndex": 224,
       "fragmentIndex": 0,
@@ -908,8 +908,8 @@
       "unassigned": false
     },
     {
-      "time": 866.5,
-      "source": "manual-insert",
+      "time": 865.995,
+      "source": "manual",
       "syncIndex": 99,
       "paragraphIndex": 226,
       "fragmentIndex": 0,
@@ -917,8 +917,8 @@
       "unassigned": false
     },
     {
-      "time": 872.292,
-      "source": "manual-insert",
+      "time": 871.867,
+      "source": "manual",
       "syncIndex": 100,
       "paragraphIndex": 228,
       "fragmentIndex": 0,
@@ -926,8 +926,8 @@
       "unassigned": false
     },
     {
-      "time": 882.508,
-      "source": "manual-insert",
+      "time": 881.922,
+      "source": "manual",
       "syncIndex": 101,
       "paragraphIndex": 230,
       "fragmentIndex": 0,
@@ -935,8 +935,8 @@
       "unassigned": false
     },
     {
-      "time": 896.453,
-      "source": "manual-insert",
+      "time": 895.955,
+      "source": "manual",
       "syncIndex": 102,
       "paragraphIndex": 232,
       "fragmentIndex": 0,
@@ -944,8 +944,8 @@
       "unassigned": false
     },
     {
-      "time": 900.928,
-      "source": "manual-insert",
+      "time": 900.599,
+      "source": "manual",
       "syncIndex": 103,
       "paragraphIndex": 234,
       "fragmentIndex": 0,
@@ -953,8 +953,8 @@
       "unassigned": false
     },
     {
-      "time": 909.63,
-      "source": "manual-insert",
+      "time": 909.147,
+      "source": "manual",
       "syncIndex": 104,
       "paragraphIndex": 236,
       "fragmentIndex": 0,
@@ -962,8 +962,8 @@
       "unassigned": false
     },
     {
-      "time": 913.652,
-      "source": "manual-insert",
+      "time": 913.096,
+      "source": "manual",
       "syncIndex": 105,
       "paragraphIndex": 239,
       "fragmentIndex": 0,
@@ -971,8 +971,8 @@
       "unassigned": false
     },
     {
-      "time": 919.809,
-      "source": "manual-insert",
+      "time": 919.385,
+      "source": "manual",
       "syncIndex": 106,
       "paragraphIndex": 241,
       "fragmentIndex": 0,
@@ -980,8 +980,8 @@
       "unassigned": false
     },
     {
-      "time": 925.25,
-      "source": "manual-insert",
+      "time": 924.913,
+      "source": "manual",
       "syncIndex": 107,
       "paragraphIndex": 243,
       "fragmentIndex": 0,
@@ -989,8 +989,8 @@
       "unassigned": false
     },
     {
-      "time": 930.515,
-      "source": "manual-insert",
+      "time": 930.142,
+      "source": "manual",
       "syncIndex": 108,
       "paragraphIndex": 245,
       "fragmentIndex": 0,
@@ -998,8 +998,8 @@
       "unassigned": false
     },
     {
-      "time": 936.131,
-      "source": "manual-insert",
+      "time": 935.582,
+      "source": "manual",
       "syncIndex": 109,
       "paragraphIndex": 247,
       "fragmentIndex": 0,
@@ -1007,8 +1007,8 @@
       "unassigned": false
     },
     {
-      "time": 941.476,
-      "source": "manual-insert",
+      "time": 941.081,
+      "source": "manual",
       "syncIndex": 110,
       "paragraphIndex": 249,
       "fragmentIndex": 0,
@@ -1016,8 +1016,8 @@
       "unassigned": false
     },
     {
-      "time": 947.707,
-      "source": "manual-insert",
+      "time": 947.099,
+      "source": "manual",
       "syncIndex": 111,
       "paragraphIndex": 252,
       "fragmentIndex": 0,
@@ -1025,8 +1025,8 @@
       "unassigned": false
     },
     {
-      "time": 953.674,
-      "source": "manual-insert",
+      "time": 953.3,
+      "source": "manual",
       "syncIndex": 112,
       "paragraphIndex": 254,
       "fragmentIndex": 0,
@@ -1034,8 +1034,8 @@
       "unassigned": false
     },
     {
-      "time": 959.458,
-      "source": "manual-insert",
+      "time": 958.887,
+      "source": "manual",
       "syncIndex": 113,
       "paragraphIndex": 256,
       "fragmentIndex": 0,
@@ -1043,8 +1043,8 @@
       "unassigned": false
     },
     {
-      "time": 964.723,
-      "source": "manual-insert",
+      "time": 964.408,
+      "source": "manual",
       "syncIndex": 114,
       "paragraphIndex": 258,
       "fragmentIndex": 0,
@@ -1052,8 +1052,8 @@
       "unassigned": false
     },
     {
-      "time": 970.427,
-      "source": "manual-insert",
+      "time": 969.819,
+      "source": "manual",
       "syncIndex": 115,
       "paragraphIndex": 260,
       "fragmentIndex": 0,
@@ -1061,8 +1061,8 @@
       "unassigned": false
     },
     {
-      "time": 975.78,
-      "source": "manual-insert",
+      "time": 975.377,
+      "source": "manual",
       "syncIndex": 116,
       "paragraphIndex": 262,
       "fragmentIndex": 0,
@@ -1070,8 +1070,8 @@
       "unassigned": false
     },
     {
-      "time": 982.178,
-      "source": "manual-insert",
+      "time": 981.717,
+      "source": "manual",
       "syncIndex": 117,
       "paragraphIndex": 265,
       "fragmentIndex": 0,
@@ -1079,8 +1079,8 @@
       "unassigned": false
     },
     {
-      "time": 987.97,
-      "source": "manual-insert",
+      "time": 987.655,
+      "source": "manual",
       "syncIndex": 118,
       "paragraphIndex": 267,
       "fragmentIndex": 0,
@@ -1088,8 +1088,8 @@
       "unassigned": false
     },
     {
-      "time": 993.674,
-      "source": "manual-insert",
+      "time": 993.212,
+      "source": "manual",
       "syncIndex": 119,
       "paragraphIndex": 269,
       "fragmentIndex": 0,
@@ -1097,8 +1097,8 @@
       "unassigned": false
     },
     {
-      "time": 998.888,
-      "source": "manual-insert",
+      "time": 998.47,
+      "source": "manual",
       "syncIndex": 120,
       "paragraphIndex": 271,
       "fragmentIndex": 0,
@@ -1106,8 +1106,8 @@
       "unassigned": false
     },
     {
-      "time": 1004.592,
-      "source": "manual-insert",
+      "time": 1003.969,
+      "source": "manual",
       "syncIndex": 121,
       "paragraphIndex": 273,
       "fragmentIndex": 0,
@@ -1115,8 +1115,8 @@
       "unassigned": false
     },
     {
-      "time": 1009.901,
-      "source": "manual-insert",
+      "time": 1009.409,
+      "source": "manual",
       "syncIndex": 122,
       "paragraphIndex": 275,
       "fragmentIndex": 0,
@@ -1124,8 +1124,8 @@
       "unassigned": false
     },
     {
-      "time": 1018.544,
-      "source": "manual-insert",
+      "time": 1017.738,
+      "source": "manual",
       "syncIndex": 123,
       "paragraphIndex": 279,
       "fragmentIndex": 0,
@@ -1133,8 +1133,8 @@
       "unassigned": false
     },
     {
-      "time": 1028.409,
-      "source": "manual-insert",
+      "time": 1027.888,
+      "source": "manual",
       "syncIndex": 124,
       "paragraphIndex": 282,
       "fragmentIndex": 0,
@@ -1142,8 +1142,8 @@
       "unassigned": false
     },
     {
-      "time": 1039.027,
-      "source": "manual-insert",
+      "time": 1038.586,
+      "source": "manual",
       "syncIndex": 125,
       "paragraphIndex": 285,
       "fragmentIndex": 0,
@@ -1151,8 +1151,8 @@
       "unassigned": false
     },
     {
-      "time": 1050.866,
-      "source": "manual-insert",
+      "time": 1050.308,
+      "source": "manual",
       "syncIndex": 126,
       "paragraphIndex": 288,
       "fragmentIndex": 0,
@@ -1160,8 +1160,8 @@
       "unassigned": false
     },
     {
-      "time": 1059.158,
-      "source": "manual-insert",
+      "time": 1058.666,
+      "source": "manual",
       "syncIndex": 127,
       "paragraphIndex": 291,
       "fragmentIndex": 0,
@@ -1169,8 +1169,8 @@
       "unassigned": false
     },
     {
-      "time": 1070.295,
-      "source": "manual-insert",
+      "time": 1069.569,
+      "source": "manual",
       "syncIndex": 128,
       "paragraphIndex": 295,
       "fragmentIndex": 0,
@@ -1178,8 +1178,8 @@
       "unassigned": false
     },
     {
-      "time": 1094.551,
-      "source": "manual-insert",
+      "time": 1093.108,
+      "source": "manual",
       "syncIndex": 129,
       "paragraphIndex": 297,
       "fragmentIndex": 0,
@@ -1187,8 +1187,8 @@
       "unassigned": false
     },
     {
-      "time": 1120.628,
-      "source": "manual-insert",
+      "time": 1118.974,
+      "source": "manual",
       "syncIndex": 130,
       "paragraphIndex": 299,
       "fragmentIndex": 0,
@@ -1199,1114 +1199,1127 @@
   "manualAdjustments": [],
   "positionHistory": [
     {
-      "at": 1794578168482,
-      "action": "마커 추가",
+      "at": 1795816462336,
+      "action": "드래그 이동",
+      "paragraphIndex": 97,
+      "syncIndex": 40,
+      "position": 41,
+      "text": "1. 빠-나-띠빠-따- 웨-라마니·식카-빠당 사마-디야-미.",
+      "beforeTime": 310.603,
+      "afterTime": 309.893,
+      "saved": true
+    },
+    {
+      "at": 1795816466506,
+      "action": "드래그 이동",
+      "paragraphIndex": 100,
+      "syncIndex": 41,
+      "position": 42,
+      "text": "2. 아딘나-다-나- 웨-라마니·식카-빠당 사마-디야-미.",
+      "beforeTime": 320.724,
+      "afterTime": 320.27,
+      "saved": true
+    },
+    {
+      "at": 1795816469528,
+      "action": "드래그 이동",
+      "paragraphIndex": 103,
+      "syncIndex": 42,
+      "position": 43,
+      "text": "3. 아브라흐마짜리야- 웨-라마니·식카-빠당 사마-디야-미.",
+      "beforeTime": 330.771,
+      "afterTime": 330.208,
+      "saved": true
+    },
+    {
+      "at": 1795816472469,
+      "action": "드래그 이동",
+      "paragraphIndex": 106,
+      "syncIndex": 43,
+      "position": 44,
+      "text": "4. 무사-와-다- 웨-라마니·식카-빠당 사마-디야-미.",
+      "beforeTime": 340.855,
+      "afterTime": 340.058,
+      "saved": true
+    },
+    {
+      "at": 1795816476295,
+      "action": "드래그 이동",
+      "paragraphIndex": 109,
+      "syncIndex": 44,
+      "position": 45,
+      "text": "5. 수라-메-라야·맛자빠마-닫타-나- 웨-라마니·식카-빠당 사마-디야-미.",
+      "beforeTime": 350.859,
+      "afterTime": 350.405,
+      "saved": true
+    },
+    {
+      "at": 1795816479303,
+      "action": "드래그 이동",
+      "paragraphIndex": 112,
+      "syncIndex": 45,
+      "position": 46,
+      "text": "6. 위깔-라·보-자나- 웨-라마니·식카-빠당 사마-디야-미.",
+      "beforeTime": 364.541,
+      "afterTime": 364.233,
+      "saved": true
+    },
+    {
+      "at": 1795816483210,
+      "action": "드래그 이동",
+      "paragraphIndex": 115,
+      "syncIndex": 46,
+      "position": 47,
+      "text": "7. 낫짜·기-따·와-디따·위수-까닷싸나·말-라-간다·",
+      "beforeTime": 374.852,
+      "afterTime": 374.376,
+      "saved": true
+    },
+    {
+      "at": 1795816487172,
+      "action": "드래그 이동",
+      "paragraphIndex": 115,
+      "syncIndex": 47,
+      "position": 48,
+      "text": "윌레-빠나·다-라나·만다나·위부-사낟타-나-",
+      "beforeTime": 386.413,
+      "afterTime": 385.835,
+      "saved": true
+    },
+    {
+      "at": 1795816493182,
+      "action": "드래그 이동",
+      "paragraphIndex": 115,
+      "syncIndex": 48,
+      "position": 49,
+      "text": "웨-라마니·식카-빠당 사마-디야-미.",
+      "beforeTime": 395.488,
+      "afterTime": 395.246,
+      "saved": true
+    },
+    {
+      "at": 1795816495951,
+      "action": "드래그 이동",
+      "paragraphIndex": 118,
+      "syncIndex": 49,
+      "position": 50,
+      "text": "8. 웃짜-사야나·마-하사야나- 웨-라마니·식카-빠당",
+      "beforeTime": 401.543,
+      "afterTime": 401.213,
+      "saved": true
+    },
+    {
+      "at": 1795816502416,
+      "action": "드래그 이동",
+      "paragraphIndex": 118,
+      "syncIndex": 50,
+      "position": 51,
+      "text": "사마-디야-미.",
+      "beforeTime": 410.552,
+      "afterTime": 410.34,
+      "saved": true
+    },
+    {
+      "at": 1795816504347,
+      "action": "드래그 이동",
+      "paragraphIndex": 121,
+      "syncIndex": 51,
+      "position": 52,
+      "text": "이당 메- 실-랑 막가팔라냐-낫사 빳짜요- 호-뚜.",
+      "beforeTime": 413.733,
+      "afterTime": 413.353,
+      "saved": true
+    },
+    {
+      "at": 1795816510570,
+      "action": "드래그 이동",
+      "paragraphIndex": 125,
+      "syncIndex": 52,
+      "position": 53,
+      "text": "아항 아웨-로- 호-미. 아뱌-빳조- 호-미.",
+      "beforeTime": 428.775,
+      "afterTime": 427.832,
+      "saved": true
+    },
+    {
+      "at": 1795816513801,
+      "action": "드래그 이동",
+      "paragraphIndex": 127,
+      "syncIndex": 53,
+      "position": 54,
+      "text": "아니-고- 호-미. 수키- 앋따-낭 빠리하라-미.",
+      "beforeTime": 440.49,
+      "afterTime": 440.139,
+      "saved": true
+    },
+    {
+      "at": 1795816517900,
+      "action": "드래그 이동",
+      "paragraphIndex": 130,
+      "syncIndex": 54,
+      "position": 55,
+      "text": "마마 마-따-삐뚜·아-짜리야- 짜,",
+      "beforeTime": 454.611,
+      "afterTime": 454.055,
+      "saved": true
+    },
+    {
+      "at": 1795816521528,
+      "action": "드래그 이동",
+      "paragraphIndex": 132,
+      "syncIndex": 55,
+      "position": 56,
+      "text": "냐-띠·믿따- 짜, 사브라흐마짜-리노- 짜",
+      "beforeTime": 463.517,
+      "afterTime": 463.349,
+      "saved": true
+    },
+    {
+      "at": 1795816525465,
+      "action": "드래그 이동",
+      "paragraphIndex": 134,
+      "syncIndex": 56,
+      "position": 57,
+      "text": "아웨-라- 혼뚜, 아뱌-빳자- 혼뚜,",
+      "beforeTime": 473.645,
+      "afterTime": 473.082,
+      "saved": true
+    },
+    {
+      "at": 1795816528751,
+      "action": "드래그 이동",
+      "paragraphIndex": 136,
+      "syncIndex": 57,
+      "position": 58,
+      "text": "아니-가- 혼뚜, 수키- 앋따-낭 빠리하란뚜.",
+      "beforeTime": 483.781,
+      "afterTime": 483.4,
+      "saved": true
+    },
+    {
+      "at": 1795816532554,
+      "action": "드래그 이동",
+      "paragraphIndex": 139,
+      "syncIndex": 58,
+      "position": 59,
+      "text": "이마스밍 아-라-메- 삽베- 요-기노-",
+      "beforeTime": 497.901,
+      "afterTime": 497.287,
+      "saved": true
+    },
+    {
+      "at": 1795816535029,
+      "action": "드래그 이동",
+      "paragraphIndex": 141,
+      "syncIndex": 59,
+      "position": 60,
+      "text": "아웨-라- 혼뚜, 아뱌-빳자- 혼뚜,",
+      "beforeTime": 507.898,
+      "afterTime": 507.43,
+      "saved": true
+    },
+    {
+      "at": 1795816537070,
+      "action": "드래그 이동",
+      "paragraphIndex": 143,
+      "syncIndex": 60,
+      "position": 61,
+      "text": "아니-가- 혼뚜, 수키- 앋따-낭 빠리하란뚜.",
+      "beforeTime": 517.77,
+      "afterTime": 517.426,
+      "saved": true
+    },
+    {
+      "at": 1795816541345,
+      "action": "드래그 이동",
+      "paragraphIndex": 146,
+      "syncIndex": 61,
+      "position": 62,
+      "text": "이마스밍 아-라-메-",
+      "beforeTime": 531.89,
+      "afterTime": 531.283,
+      "saved": true
+    },
+    {
+      "at": 1795816544420,
+      "action": "드래그 이동",
+      "paragraphIndex": 148,
+      "syncIndex": 62,
+      "position": 63,
+      "text": "삽베- 빅쿠·사-마네-라- 짜,",
+      "beforeTime": 537.287,
+      "afterTime": 536.863,
+      "saved": true
+    },
+    {
+      "at": 1795816546828,
+      "action": "드래그 이동",
+      "paragraphIndex": 150,
+      "syncIndex": 63,
+      "position": 64,
+      "text": "우빠-사까·우빠-시까-요- 짜",
+      "beforeTime": 544.088,
+      "afterTime": 543.525,
+      "saved": true
+    },
+    {
+      "at": 1795816552213,
+      "action": "드래그 이동",
+      "paragraphIndex": 152,
+      "syncIndex": 64,
+      "position": 65,
+      "text": "아웨-라- 혼뚜, 아뱌-빳자- 혼뚜,",
+      "beforeTime": 551.1,
+      "afterTime": 550.595,
+      "saved": true
+    },
+    {
+      "at": 1795816553844,
+      "action": "드래그 이동",
+      "paragraphIndex": 154,
+      "syncIndex": 65,
+      "position": 66,
+      "text": "아니-가- 혼뚜, 수키- 앋따-낭 빠리하란뚜.",
+      "beforeTime": 561.104,
+      "afterTime": 560.658,
+      "saved": true
+    },
+    {
+      "at": 1795816556425,
+      "action": "드래그 이동",
+      "paragraphIndex": 157,
+      "syncIndex": 66,
+      "position": 67,
+      "text": "암하-깡 짜뚜빳짜야·다-야까-",
+      "beforeTime": 575.049,
+      "afterTime": 574.369,
+      "saved": true
+    },
+    {
+      "at": 1795816558705,
+      "action": "드래그 이동",
+      "paragraphIndex": 159,
+      "syncIndex": 67,
+      "position": 68,
+      "text": "아웨-라- 혼뚜, 아뱌-빳자- 혼뚜,",
+      "beforeTime": 583.254,
+      "afterTime": 582.786,
+      "saved": true
+    },
+    {
+      "at": 1795816575716,
+      "action": "드래그 이동",
+      "paragraphIndex": 161,
+      "syncIndex": 68,
+      "position": 69,
+      "text": "아니-가- 혼뚜, 수키- 앋따-낭 빠리하란뚜.",
+      "beforeTime": 593.294,
+      "afterTime": 592.994,
+      "saved": true
+    },
+    {
+      "at": 1795816603034,
+      "action": "드래그 이동",
+      "paragraphIndex": 115,
+      "syncIndex": 47,
+      "position": 48,
+      "text": "윌레-빠나·다-라나·만다나·위부-사낟타-나-",
+      "beforeTime": 385.835,
+      "afterTime": 386.062,
+      "saved": true
+    },
+    {
+      "at": 1795816628750,
+      "action": "드래그 이동",
+      "paragraphIndex": 164,
+      "syncIndex": 69,
+      "position": 70,
+      "text": "암하-깡 아-락카·데-와따-,",
+      "beforeTime": 607.159,
+      "afterTime": 606.588,
+      "saved": true
+    },
+    {
+      "at": 1795816632568,
+      "action": "드래그 이동",
+      "paragraphIndex": 166,
+      "syncIndex": 70,
+      "position": 71,
+      "text": "이마스밍 위하-레-, 이마스밍 아-와-세-,",
+      "beforeTime": 614.98,
+      "afterTime": 614.42,
+      "saved": true
+    },
+    {
+      "at": 1795816635292,
+      "action": "드래그 이동",
+      "paragraphIndex": 168,
+      "syncIndex": 71,
+      "position": 72,
+      "text": "이마스밍 아-라-메- 아-락카·데-와따-",
+      "beforeTime": 624.834,
+      "afterTime": 624.336,
+      "saved": true
+    },
+    {
+      "at": 1795816638328,
+      "action": "드래그 이동",
+      "paragraphIndex": 170,
+      "syncIndex": 72,
+      "position": 73,
+      "text": "아웨-라- 혼뚜, 아뱌-빳자- 혼뚜,",
+      "beforeTime": 634.611,
+      "afterTime": 634.128,
+      "saved": true
+    },
+    {
+      "at": 1795816640455,
+      "action": "드래그 이동",
+      "paragraphIndex": 172,
+      "syncIndex": 73,
+      "position": 74,
+      "text": "아니-가- 혼뚜, 수키- 앋따-낭 빠리하란뚜.",
+      "beforeTime": 644.877,
+      "afterTime": 644.271,
+      "saved": true
+    },
+    {
+      "at": 1795816642769,
+      "action": "드래그 이동",
+      "paragraphIndex": 175,
+      "syncIndex": 74,
+      "position": 75,
+      "text": "삽베- 삳따-, 삽베- 빠-나-,",
+      "beforeTime": 658.998,
+      "afterTime": 658.304,
+      "saved": true
+    },
+    {
+      "at": 1795816643077,
+      "action": "드래그 이동",
+      "paragraphIndex": 175,
+      "syncIndex": 74,
+      "position": 75,
+      "text": "삽베- 삳따-, 삽베- 빠-나-,",
+      "beforeTime": 658.304,
+      "afterTime": 658.421,
+      "saved": true
+    },
+    {
+      "at": 1795816646309,
+      "action": "드래그 이동",
+      "paragraphIndex": 177,
+      "syncIndex": 75,
+      "position": 76,
+      "text": "삽베- 부-따-, 삽베- 뿍갈라-,",
+      "beforeTime": 667.861,
+      "afterTime": 667.394,
+      "saved": true
+    },
+    {
+      "at": 1795816649714,
+      "action": "드래그 이동",
+      "paragraphIndex": 179,
+      "syncIndex": 76,
+      "position": 77,
+      "text": "삽베- 앋따바-와·빠리야-빤나-,",
+      "beforeTime": 676.848,
+      "afterTime": 676.162,
+      "saved": true
+    },
+    {
+      "at": 1795816653480,
+      "action": "드래그 이동",
+      "paragraphIndex": 181,
+      "syncIndex": 77,
+      "position": 78,
+      "text": "삽바- 읻티요-, 삽베- 뿌리사-,",
+      "beforeTime": 685.053,
+      "afterTime": 684.637,
+      "saved": true
+    },
+    {
+      "at": 1795816662706,
+      "action": "드래그 이동",
+      "paragraphIndex": 183,
+      "syncIndex": 78,
+      "position": 79,
+      "text": "삽베- 아리야-, 삽베- 아나리야-,",
+      "beforeTime": 693.996,
+      "afterTime": 693.433,
+      "saved": true
+    },
+    {
+      "at": 1795816664761,
+      "action": "드래그 이동",
+      "paragraphIndex": 185,
+      "syncIndex": 79,
+      "position": 80,
+      "text": "삽베- 데-와-, 삽베- 마눗싸-,",
+      "beforeTime": 703.035,
+      "afterTime": 702.471,
+      "saved": true
+    },
+    {
+      "at": 1795816666779,
+      "action": "드래그 이동",
+      "paragraphIndex": 187,
+      "syncIndex": 80,
+      "position": 81,
+      "text": "삽베- 위니빠-띠까-",
+      "beforeTime": 712.373,
+      "afterTime": 711.831,
+      "saved": true
+    },
+    {
+      "at": 1795816670694,
+      "action": "드래그 이동",
+      "paragraphIndex": 189,
+      "syncIndex": 81,
+      "position": 82,
+      "text": "아웨-라- 혼뚜, 아뱌-빳자- 혼뚜,",
+      "beforeTime": 718.559,
+      "afterTime": 717.791,
+      "saved": true
+    },
+    {
+      "at": 1795816675340,
+      "action": "드래그 이동",
+      "paragraphIndex": 191,
+      "syncIndex": 82,
+      "position": 83,
+      "text": "아니-가- 혼뚜, 수키- 앋따-낭 빠리하란뚜.",
+      "beforeTime": 729.089,
+      "afterTime": 728.519,
+      "saved": true
+    },
+    {
+      "at": 1795816678401,
+      "action": "드래그 이동",
+      "paragraphIndex": 193,
+      "syncIndex": 83,
+      "position": 84,
+      "text": "둑카- 뭇짠뚜.",
+      "beforeTime": 743.298,
+      "afterTime": 742.698,
+      "saved": true
+    },
+    {
+      "at": 1795816681012,
+      "action": "드래그 이동",
+      "paragraphIndex": 195,
+      "syncIndex": 84,
+      "position": 85,
+      "text": "야타-랃다·삼빧띠또- 마-위갓찬뚜.",
+      "beforeTime": 748.117,
+      "afterTime": 747.488,
+      "saved": true
+    },
+    {
+      "at": 1795816683733,
+      "action": "드래그 이동",
+      "paragraphIndex": 197,
+      "syncIndex": 85,
+      "position": 86,
+      "text": "깜맛싸까-.",
+      "beforeTime": 756.694,
+      "afterTime": 756.409,
+      "saved": true
+    },
+    {
+      "at": 1795816684303,
+      "action": "드래그 이동",
+      "paragraphIndex": 197,
+      "syncIndex": 85,
+      "position": 86,
+      "text": "깜맛싸까-.",
+      "beforeTime": 756.409,
+      "afterTime": 757.053,
+      "saved": true
+    },
+    {
+      "at": 1795816696771,
+      "action": "드래그 이동",
+      "paragraphIndex": 197,
+      "syncIndex": 85,
+      "position": 86,
+      "text": "깜맛싸까-.",
+      "beforeTime": 757.053,
+      "afterTime": 756.314,
+      "saved": true
+    },
+    {
+      "at": 1795816699801,
+      "action": "드래그 이동",
+      "paragraphIndex": 200,
+      "syncIndex": 86,
+      "position": 87,
+      "text": "뿌랃티마-야 디사-야, 빳치마-야 디사-야,",
+      "beforeTime": 760.665,
+      "afterTime": 760.226,
+      "saved": true
+    },
+    {
+      "at": 1795816702621,
+      "action": "드래그 이동",
+      "paragraphIndex": 202,
+      "syncIndex": 87,
+      "position": 88,
+      "text": "욷따라-야 디사-야, 닥키나-야 디사-야,",
+      "beforeTime": 771.546,
+      "afterTime": 771.137,
+      "saved": true
+    },
+    {
+      "at": 1795816705516,
+      "action": "드래그 이동",
       "paragraphIndex": 204,
+      "syncIndex": 88,
+      "position": 89,
+      "text": "뿌랃티마-야 아누디사-야,",
+      "beforeTime": 781.849,
+      "afterTime": 781.543,
+      "saved": true
+    },
+    {
+      "at": 1795816708343,
+      "action": "드래그 이동",
+      "paragraphIndex": 206,
+      "syncIndex": 89,
+      "position": 90,
+      "text": "빳치마-야 아누디사-야,",
+      "beforeTime": 787.071,
+      "afterTime": 786.742,
+      "saved": true
+    },
+    {
+      "at": 1795816710870,
+      "action": "드래그 이동",
+      "paragraphIndex": 208,
       "syncIndex": 90,
       "position": 91,
-      "text": "뿌랃티마-야 아누디사-야,",
-      "beforeTime": null,
-      "afterTime": 781.849,
+      "text": "욷따라-야 아누디사-야,",
+      "beforeTime": 792.423,
+      "afterTime": 792.058,
       "saved": true
     },
     {
-      "at": 1794578177405,
-      "action": "마커 추가",
-      "paragraphIndex": 206,
+      "at": 1795816713204,
+      "action": "드래그 이동",
+      "paragraphIndex": 210,
       "syncIndex": 91,
       "position": 92,
-      "text": "빳치마-야 아누디사-야,",
-      "beforeTime": null,
-      "afterTime": 787.071,
+      "text": "닥키나-야 아누디사-야,",
+      "beforeTime": 797.637,
+      "afterTime": 797.177,
       "saved": true
     },
     {
-      "at": 1794578180368,
-      "action": "마커 추가",
-      "paragraphIndex": 208,
+      "at": 1795816715985,
+      "action": "드래그 이동",
+      "paragraphIndex": 212,
       "syncIndex": 92,
       "position": 93,
-      "text": "욷따라-야 아누디사-야,",
-      "beforeTime": null,
-      "afterTime": 792.423,
+      "text": "헫티마-야 디사-야, 우빠리마-야 디사-야",
+      "beforeTime": 802.99,
+      "afterTime": 802.179,
       "saved": true
     },
     {
-      "at": 1794578185739,
-      "action": "마커 삭제",
-      "paragraphIndex": 210,
+      "at": 1795816719279,
+      "action": "드래그 이동",
+      "paragraphIndex": 212,
+      "syncIndex": 92,
+      "position": 93,
+      "text": "헫티마-야 디사-야, 우빠리마-야 디사-야",
+      "beforeTime": 802.179,
+      "afterTime": 802.493,
+      "saved": true
+    },
+    {
+      "at": 1795816721319,
+      "action": "드래그 이동",
+      "paragraphIndex": 214,
       "syncIndex": 93,
       "position": 94,
-      "text": "닥키나-야 아누디사-야,",
-      "beforeTime": 797.82,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578186414,
-      "action": "마커 추가",
-      "paragraphIndex": 210,
-      "syncIndex": 93,
-      "position": 94,
-      "text": "닥키나-야 아누디사-야,",
-      "beforeTime": null,
-      "afterTime": 797.637,
-      "saved": true
-    },
-    {
-      "at": 1794578189470,
-      "action": "마커 삭제",
-      "paragraphIndex": 212,
-      "syncIndex": 94,
-      "position": 95,
-      "text": "헫티마-야 디사-야, 우빠리마-야 디사-야",
-      "beforeTime": 803.26,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578190812,
-      "action": "마커 추가",
-      "paragraphIndex": 212,
-      "syncIndex": 94,
-      "position": 95,
-      "text": "헫티마-야 디사-야, 우빠리마-야 디사-야",
-      "beforeTime": null,
-      "afterTime": 802.99,
-      "saved": true
-    },
-    {
-      "at": 1794578199641,
-      "action": "마커 삭제",
-      "paragraphIndex": 214,
-      "syncIndex": 95,
-      "position": 96,
       "text": "삽베- 삳따-, 삽베- 빠-나-,",
-      "beforeTime": 813.94,
-      "afterTime": null,
+      "beforeTime": 814.354,
+      "afterTime": 813.93,
       "saved": true
     },
     {
-      "at": 1794578201373,
-      "action": "마커 추가",
-      "paragraphIndex": 214,
-      "syncIndex": 95,
-      "position": 96,
-      "text": "삽베- 삳따-, 삽베- 빠-나-,",
-      "beforeTime": null,
-      "afterTime": 814.354,
-      "saved": true
-    },
-    {
-      "at": 1794578211220,
-      "action": "마커 추가",
+      "at": 1795816724484,
+      "action": "드래그 이동",
       "paragraphIndex": 216,
+      "syncIndex": 94,
+      "position": 95,
+      "text": "삽베- 부-따-, 삽베- 뿍갈라-,",
+      "beforeTime": 823.034,
+      "afterTime": 822.756,
+      "saved": true
+    },
+    {
+      "at": 1795816728324,
+      "action": "드래그 이동",
+      "paragraphIndex": 218,
+      "syncIndex": 95,
+      "position": 96,
+      "text": "삽베- 앋따바-와·빠리야-빤나-,",
+      "beforeTime": 831.941,
+      "afterTime": 831.465,
+      "saved": true
+    },
+    {
+      "at": 1795816730853,
+      "action": "드래그 이동",
+      "paragraphIndex": 220,
       "syncIndex": 96,
       "position": 97,
-      "text": "삽베- 부-따-, 삽베- 뿍갈라-,",
-      "beforeTime": null,
-      "afterTime": 823.034,
-      "saved": true
-    },
-    {
-      "at": 1794578218541,
-      "action": "마커 삭제",
-      "paragraphIndex": 218,
-      "syncIndex": 97,
-      "position": 98,
-      "text": "삽베- 앋따바-와·빠리야-빤나-,",
-      "beforeTime": 832.16,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578220718,
-      "action": "마커 추가",
-      "paragraphIndex": 218,
-      "syncIndex": 97,
-      "position": 98,
-      "text": "삽베- 앋따바-와·빠리야-빤나-,",
-      "beforeTime": null,
-      "afterTime": 831.941,
-      "saved": true
-    },
-    {
-      "at": 1794578227564,
-      "action": "마커 삭제",
-      "paragraphIndex": 220,
-      "syncIndex": 98,
-      "position": 99,
       "text": "삽바- 읻티요-, 삽베- 뿌리사-,",
-      "beforeTime": 840.4,
-      "afterTime": null,
+      "beforeTime": 840.138,
+      "afterTime": 839.677,
       "saved": true
     },
     {
-      "at": 1794578230227,
-      "action": "마커 추가",
-      "paragraphIndex": 220,
-      "syncIndex": 98,
-      "position": 99,
-      "text": "삽바- 읻티요-, 삽베- 뿌리사-,",
-      "beforeTime": null,
-      "afterTime": 840.138,
-      "saved": true
-    },
-    {
-      "at": 1794578236693,
-      "action": "마커 추가",
+      "at": 1795816733001,
+      "action": "드래그 이동",
       "paragraphIndex": 222,
+      "syncIndex": 97,
+      "position": 98,
+      "text": "삽베- 아리야-, 삽베- 아나리야-,",
+      "beforeTime": 848.694,
+      "afterTime": 848.364,
+      "saved": true
+    },
+    {
+      "at": 1795816736144,
+      "action": "드래그 이동",
+      "paragraphIndex": 224,
+      "syncIndex": 98,
+      "position": 99,
+      "text": "삽베- 데-와-, 삽베- 마눗싸-,",
+      "beforeTime": 857.637,
+      "afterTime": 857.337,
+      "saved": true
+    },
+    {
+      "at": 1795816738829,
+      "action": "드래그 이동",
+      "paragraphIndex": 226,
       "syncIndex": 99,
       "position": 100,
-      "text": "삽베- 아리야-, 삽베- 아나리야-,",
-      "beforeTime": null,
-      "afterTime": 848.694,
-      "saved": true
-    },
-    {
-      "at": 1794578240301,
-      "action": "마커 삭제",
-      "paragraphIndex": 224,
-      "syncIndex": 100,
-      "position": 101,
-      "text": "삽베- 데-와-, 삽베- 마눗싸-,",
-      "beforeTime": 853.28,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578244260,
-      "action": "마커 삭제",
-      "paragraphIndex": 224,
-      "syncIndex": 100,
-      "position": 101,
-      "text": "삽베- 데-와-, 삽베- 마눗싸-,",
-      "beforeTime": 857.96,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578247831,
-      "action": "마커 추가",
-      "paragraphIndex": 224,
-      "syncIndex": 100,
-      "position": 101,
-      "text": "삽베- 데-와-, 삽베- 마눗싸-,",
-      "beforeTime": null,
-      "afterTime": 857.637,
-      "saved": true
-    },
-    {
-      "at": 1794578252536,
-      "action": "마커 삭제",
-      "paragraphIndex": 226,
-      "syncIndex": 101,
-      "position": 102,
       "text": "삽베- 위니빠-띠까-",
-      "beforeTime": 866.72,
-      "afterTime": null,
+      "beforeTime": 866.5,
+      "afterTime": 865.995,
       "saved": true
     },
     {
-      "at": 1794578253788,
-      "action": "마커 추가",
-      "paragraphIndex": 226,
-      "syncIndex": 101,
-      "position": 102,
-      "text": "삽베- 위니빠-띠까-",
-      "beforeTime": null,
-      "afterTime": 866.5,
-      "saved": true
-    },
-    {
-      "at": 1794578261230,
-      "action": "마커 추가",
+      "at": 1795816741874,
+      "action": "드래그 이동",
       "paragraphIndex": 228,
+      "syncIndex": 100,
+      "position": 101,
+      "text": "아웨-라- 혼뚜, 아뱌-빳자- 혼뚜,",
+      "beforeTime": 872.292,
+      "afterTime": 871.867,
+      "saved": true
+    },
+    {
+      "at": 1795816744673,
+      "action": "드래그 이동",
+      "paragraphIndex": 230,
+      "syncIndex": 101,
+      "position": 102,
+      "text": "아니-가- 혼뚜, 수키- 앋따-낭 빠리하란뚜.",
+      "beforeTime": 882.508,
+      "afterTime": 881.922,
+      "saved": true
+    },
+    {
+      "at": 1795816748078,
+      "action": "드래그 이동",
+      "paragraphIndex": 232,
       "syncIndex": 102,
       "position": 103,
-      "text": "아웨-라- 혼뚜, 아뱌-빳자- 혼뚜,",
-      "beforeTime": null,
-      "afterTime": 872.292,
-      "saved": true
-    },
-    {
-      "at": 1794578266488,
-      "action": "마커 삭제",
-      "paragraphIndex": 230,
-      "syncIndex": 103,
-      "position": 104,
-      "text": "아니-가- 혼뚜, 수키- 앋따-낭 빠리하란뚜.",
-      "beforeTime": 877.42,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578269392,
-      "action": "마커 추가",
-      "paragraphIndex": 230,
-      "syncIndex": 103,
-      "position": 104,
-      "text": "아니-가- 혼뚜, 수키- 앋따-낭 빠리하란뚜.",
-      "beforeTime": null,
-      "afterTime": 882.508,
-      "saved": true
-    },
-    {
-      "at": 1794578274002,
-      "action": "마커 삭제",
-      "paragraphIndex": 232,
-      "syncIndex": 104,
-      "position": 105,
       "text": "둑카- 뭇짠뚜.",
-      "beforeTime": 887.76,
-      "afterTime": null,
+      "beforeTime": 896.453,
+      "afterTime": 895.955,
       "saved": true
     },
     {
-      "at": 1794578284443,
-      "action": "마커 삭제",
-      "paragraphIndex": 232,
-      "syncIndex": 104,
-      "position": 105,
-      "text": "둑카- 뭇짠뚜.",
-      "beforeTime": 896.8,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578285763,
-      "action": "마커 추가",
-      "paragraphIndex": 232,
-      "syncIndex": 104,
-      "position": 105,
-      "text": "둑카- 뭇짠뚜.",
-      "beforeTime": null,
-      "afterTime": 896.453,
-      "saved": true
-    },
-    {
-      "at": 1794578292806,
-      "action": "마커 추가",
+      "at": 1795816752623,
+      "action": "드래그 이동",
       "paragraphIndex": 234,
+      "syncIndex": 103,
+      "position": 104,
+      "text": "야타-랃다·삼빧띠또- 마-위갓찬뚜.",
+      "beforeTime": 900.928,
+      "afterTime": 900.599,
+      "saved": true
+    },
+    {
+      "at": 1795816756172,
+      "action": "드래그 이동",
+      "paragraphIndex": 236,
+      "syncIndex": 104,
+      "position": 105,
+      "text": "깜맛싸까-.",
+      "beforeTime": 909.63,
+      "afterTime": 909.308,
+      "saved": true
+    },
+    {
+      "at": 1795816759764,
+      "action": "드래그 이동",
+      "paragraphIndex": 236,
+      "syncIndex": 104,
+      "position": 105,
+      "text": "깜맛싸까-.",
+      "beforeTime": 909.308,
+      "afterTime": 909.067,
+      "saved": true
+    },
+    {
+      "at": 1795816763972,
+      "action": "드래그 이동",
+      "paragraphIndex": 236,
+      "syncIndex": 104,
+      "position": 105,
+      "text": "깜맛싸까-.",
+      "beforeTime": 909.067,
+      "afterTime": 909.147,
+      "saved": true
+    },
+    {
+      "at": 1795816766515,
+      "action": "드래그 이동",
+      "paragraphIndex": 239,
       "syncIndex": 105,
       "position": 106,
-      "text": "야타-랃다·삼빧띠또- 마-위갓찬뚜.",
-      "beforeTime": null,
-      "afterTime": 900.928,
+      "text": "욷당 야-와 바왁가- 짜,",
+      "beforeTime": 913.652,
+      "afterTime": 913.096,
       "saved": true
     },
     {
-      "at": 1794578295537,
-      "action": "마커 삭제",
-      "paragraphIndex": 236,
-      "syncIndex": 106,
-      "position": 107,
-      "text": "깜맛싸까-.",
-      "beforeTime": 906.62,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578299069,
-      "action": "마커 삭제",
-      "paragraphIndex": 236,
-      "syncIndex": 106,
-      "position": 107,
-      "text": "깜맛싸까-.",
-      "beforeTime": 913.98,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578300525,
-      "action": "마커 추가",
-      "paragraphIndex": 236,
-      "syncIndex": 106,
-      "position": 107,
-      "text": "깜맛싸까-.",
-      "beforeTime": null,
-      "afterTime": 913.652,
-      "saved": true
-    },
-    {
-      "at": 1794578304845,
-      "action": "마커 추가",
-      "paragraphIndex": 236,
-      "syncIndex": 106,
-      "position": 107,
-      "text": "깜맛싸까-.",
-      "beforeTime": null,
-      "afterTime": 909.74,
-      "saved": true
-    },
-    {
-      "at": 1794578307328,
-      "action": "마커 삭제",
-      "paragraphIndex": 236,
-      "syncIndex": 106,
-      "position": 107,
-      "text": "깜맛싸까-.",
-      "beforeTime": 909.74,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578309355,
-      "action": "마커 추가",
-      "paragraphIndex": 236,
-      "syncIndex": 106,
-      "position": 107,
-      "text": "깜맛싸까-.",
-      "beforeTime": null,
-      "afterTime": 909.63,
-      "saved": true
-    },
-    {
-      "at": 1794578328609,
-      "action": "마커 삭제",
+      "at": 1795816768832,
+      "action": "드래그 이동",
       "paragraphIndex": 241,
-      "syncIndex": 108,
-      "position": 109,
+      "syncIndex": 106,
+      "position": 107,
       "text": "아도- 야-와 아위-찌또-,",
-      "beforeTime": 919.96,
-      "afterTime": null,
+      "beforeTime": 919.809,
+      "afterTime": 919.385,
       "saved": true
     },
     {
-      "at": 1794578329825,
-      "action": "마커 추가",
-      "paragraphIndex": 241,
-      "syncIndex": 108,
-      "position": 109,
-      "text": "아도- 야-와 아위-찌또-,",
-      "beforeTime": null,
-      "afterTime": 919.809,
-      "saved": true
-    },
-    {
-      "at": 1794578333994,
-      "action": "마커 추가",
+      "at": 1795816771045,
+      "action": "드래그 이동",
       "paragraphIndex": 243,
+      "syncIndex": 107,
+      "position": 108,
+      "text": "사만따- 짝까왈-레-수,",
+      "beforeTime": 925.25,
+      "afterTime": 924.913,
+      "saved": true
+    },
+    {
+      "at": 1795816774098,
+      "action": "드래그 이동",
+      "paragraphIndex": 245,
+      "syncIndex": 108,
+      "position": 109,
+      "text": "예- 삳따- 빠타위-짜라-,",
+      "beforeTime": 930.515,
+      "afterTime": 930.142,
+      "saved": true
+    },
+    {
+      "at": 1795816775928,
+      "action": "드래그 이동",
+      "paragraphIndex": 247,
       "syncIndex": 109,
       "position": 110,
-      "text": "사만따- 짝까왈-레-수,",
-      "beforeTime": null,
-      "afterTime": 925.25,
-      "saved": true
-    },
-    {
-      "at": 1794578336800,
-      "action": "마커 삭제",
-      "paragraphIndex": 245,
-      "syncIndex": 110,
-      "position": 111,
-      "text": "예- 삳따- 빠타위-짜라-,",
-      "beforeTime": 930.76,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578338203,
-      "action": "마커 추가",
-      "paragraphIndex": 245,
-      "syncIndex": 110,
-      "position": 111,
-      "text": "예- 삳따- 빠타위-짜라-,",
-      "beforeTime": null,
-      "afterTime": 930.515,
-      "saved": true
-    },
-    {
-      "at": 1794578340581,
-      "action": "마커 삭제",
-      "paragraphIndex": 247,
-      "syncIndex": 111,
-      "position": 112,
       "text": "아뱌-빳자- 니웨-라- 짜,",
-      "beforeTime": 936.36,
-      "afterTime": null,
+      "beforeTime": 936.131,
+      "afterTime": 935.582,
       "saved": true
     },
     {
-      "at": 1794578341340,
-      "action": "마커 추가",
-      "paragraphIndex": 247,
-      "syncIndex": 111,
-      "position": 112,
-      "text": "아뱌-빳자- 니웨-라- 짜,",
-      "beforeTime": null,
-      "afterTime": 936.131,
-      "saved": true
-    },
-    {
-      "at": 1794578348710,
-      "action": "마커 추가",
+      "at": 1795816778202,
+      "action": "드래그 이동",
       "paragraphIndex": 249,
+      "syncIndex": 110,
+      "position": 111,
+      "text": "닏둑카- 짜누빧다와-.",
+      "beforeTime": 941.476,
+      "afterTime": 941.023,
+      "saved": true
+    },
+    {
+      "at": 1795816778621,
+      "action": "드래그 이동",
+      "paragraphIndex": 249,
+      "syncIndex": 110,
+      "position": 111,
+      "text": "닏둑카- 짜누빧다와-.",
+      "beforeTime": 941.023,
+      "afterTime": 941.403,
+      "saved": true
+    },
+    {
+      "at": 1795816781420,
+      "action": "드래그 이동",
+      "paragraphIndex": 249,
+      "syncIndex": 110,
+      "position": 111,
+      "text": "닏둑카- 짜누빧다와-.",
+      "beforeTime": 941.403,
+      "afterTime": 941.081,
+      "saved": true
+    },
+    {
+      "at": 1795816785049,
+      "action": "드래그 이동",
+      "paragraphIndex": 252,
+      "syncIndex": 111,
+      "position": 112,
+      "text": "욷당 야-와 바왁가- 짜,",
+      "beforeTime": 947.707,
+      "afterTime": 947.099,
+      "saved": true
+    },
+    {
+      "at": 1795816787165,
+      "action": "드래그 이동",
+      "paragraphIndex": 254,
       "syncIndex": 112,
       "position": 113,
-      "text": "닏둑카- 짜누빧다와-.",
-      "beforeTime": null,
-      "afterTime": 941.476,
+      "text": "아도- 야-와 아위-찌또-,",
+      "beforeTime": 953.674,
+      "afterTime": 953.3,
       "saved": true
     },
     {
-      "at": 1794578350413,
-      "action": "마커 삭제",
-      "paragraphIndex": 252,
+      "at": 1795816790097,
+      "action": "드래그 이동",
+      "paragraphIndex": 256,
       "syncIndex": 113,
       "position": 114,
-      "text": "욷당 야-와 바왁가- 짜,",
-      "beforeTime": 948,
-      "afterTime": null,
+      "text": "사만따- 짝까왈-레-수,",
+      "beforeTime": 959.458,
+      "afterTime": 958.887,
       "saved": true
     },
     {
-      "at": 1794578352747,
-      "action": "마커 추가",
-      "paragraphIndex": 252,
-      "syncIndex": 113,
-      "position": 114,
-      "text": "욷당 야-와 바왁가- 짜,",
-      "beforeTime": null,
-      "afterTime": 947.707,
-      "saved": true
-    },
-    {
-      "at": 1794578360449,
-      "action": "마커 삭제",
-      "paragraphIndex": 254,
+      "at": 1795816793198,
+      "action": "드래그 이동",
+      "paragraphIndex": 258,
       "syncIndex": 114,
       "position": 115,
-      "text": "아도- 야-와 아위-찌또-,",
-      "beforeTime": 953.9,
-      "afterTime": null,
+      "text": "예- 삳따- 우다께-짜라-,",
+      "beforeTime": 964.723,
+      "afterTime": 964.408,
       "saved": true
     },
     {
-      "at": 1794578361221,
-      "action": "마커 추가",
-      "paragraphIndex": 254,
-      "syncIndex": 114,
-      "position": 115,
-      "text": "아도- 야-와 아위-찌또-,",
-      "beforeTime": null,
-      "afterTime": 953.674,
-      "saved": true
-    },
-    {
-      "at": 1794578367928,
-      "action": "마커 삭제",
-      "paragraphIndex": 256,
+      "at": 1795816795103,
+      "action": "드래그 이동",
+      "paragraphIndex": 260,
       "syncIndex": 115,
       "position": 116,
-      "text": "사만따- 짝까왈-레-수,",
-      "beforeTime": 959.68,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578368530,
-      "action": "마커 추가",
-      "paragraphIndex": 256,
-      "syncIndex": 115,
-      "position": 116,
-      "text": "사만따- 짝까왈-레-수,",
-      "beforeTime": null,
-      "afterTime": 959.458,
-      "saved": true
-    },
-    {
-      "at": 1794578374148,
-      "action": "마커 삭제",
-      "paragraphIndex": 258,
-      "syncIndex": 116,
-      "position": 117,
-      "text": "예- 삳따- 우다께-짜라-,",
-      "beforeTime": 964.96,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578376000,
-      "action": "마커 추가",
-      "paragraphIndex": 258,
-      "syncIndex": 116,
-      "position": 117,
-      "text": "예- 삳따- 우다께-짜라-,",
-      "beforeTime": null,
-      "afterTime": 964.723,
-      "saved": true
-    },
-    {
-      "at": 1794578378174,
-      "action": "마커 삭제",
-      "paragraphIndex": 260,
-      "syncIndex": 117,
-      "position": 118,
       "text": "아뱌-빳자- 니웨-라- 짜,",
-      "beforeTime": 970.68,
-      "afterTime": null,
+      "beforeTime": 970.427,
+      "afterTime": 969.819,
       "saved": true
     },
     {
-      "at": 1794578379480,
-      "action": "마커 추가",
-      "paragraphIndex": 260,
-      "syncIndex": 117,
-      "position": 118,
-      "text": "아뱌-빳자- 니웨-라- 짜,",
-      "beforeTime": null,
-      "afterTime": 970.427,
-      "saved": true
-    },
-    {
-      "at": 1794578384798,
-      "action": "마커 추가",
+      "at": 1795816796762,
+      "action": "드래그 이동",
       "paragraphIndex": 262,
+      "syncIndex": 116,
+      "position": 117,
+      "text": "닏둑카- 짜누빧다와-.",
+      "beforeTime": 975.78,
+      "afterTime": 975.377,
+      "saved": true
+    },
+    {
+      "at": 1795816801322,
+      "action": "드래그 이동",
+      "paragraphIndex": 265,
+      "syncIndex": 117,
+      "position": 118,
+      "text": "욷당 야-와 바왁가- 짜,",
+      "beforeTime": 982.178,
+      "afterTime": 981.717,
+      "saved": true
+    },
+    {
+      "at": 1795816803595,
+      "action": "드래그 이동",
+      "paragraphIndex": 267,
       "syncIndex": 118,
       "position": 119,
-      "text": "닏둑카- 짜누빧다와-.",
-      "beforeTime": null,
-      "afterTime": 975.78,
+      "text": "아도- 야-와 아위-찌또-,",
+      "beforeTime": 987.97,
+      "afterTime": 987.655,
       "saved": true
     },
     {
-      "at": 1794578390371,
-      "action": "마커 삭제",
-      "paragraphIndex": 265,
+      "at": 1795816806085,
+      "action": "드래그 이동",
+      "paragraphIndex": 269,
       "syncIndex": 119,
       "position": 120,
-      "text": "욷당 야-와 바왁가- 짜,",
-      "beforeTime": 982.48,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578391295,
-      "action": "마커 추가",
-      "paragraphIndex": 265,
-      "syncIndex": 119,
-      "position": 120,
-      "text": "욷당 야-와 바왁가- 짜,",
-      "beforeTime": null,
-      "afterTime": 982.178,
-      "saved": true
-    },
-    {
-      "at": 1794578392712,
-      "action": "마커 삭제",
-      "paragraphIndex": 267,
-      "syncIndex": 120,
-      "position": 121,
-      "text": "아도- 야-와 아위-찌또-,",
-      "beforeTime": 988.34,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578394391,
-      "action": "마커 추가",
-      "paragraphIndex": 267,
-      "syncIndex": 120,
-      "position": 121,
-      "text": "아도- 야-와 아위-찌또-,",
-      "beforeTime": null,
-      "afterTime": 987.97,
-      "saved": true
-    },
-    {
-      "at": 1794578397189,
-      "action": "마커 삭제",
-      "paragraphIndex": 269,
-      "syncIndex": 121,
-      "position": 122,
       "text": "사만따- 짝까왈-레-수,",
-      "beforeTime": 993.94,
-      "afterTime": null,
+      "beforeTime": 993.674,
+      "afterTime": 993.212,
       "saved": true
     },
     {
-      "at": 1794578398833,
-      "action": "마커 추가",
-      "paragraphIndex": 269,
-      "syncIndex": 121,
-      "position": 122,
-      "text": "사만따- 짝까왈-레-수,",
-      "beforeTime": null,
-      "afterTime": 993.674,
-      "saved": true
-    },
-    {
-      "at": 1794578407832,
-      "action": "마커 추가",
+      "at": 1795816810082,
+      "action": "드래그 이동",
       "paragraphIndex": 271,
+      "syncIndex": 120,
+      "position": 121,
+      "text": "예- 삳따- 아-까-세-짜라-,",
+      "beforeTime": 998.888,
+      "afterTime": 998.47,
+      "saved": true
+    },
+    {
+      "at": 1795816812797,
+      "action": "드래그 이동",
+      "paragraphIndex": 273,
+      "syncIndex": 121,
+      "position": 122,
+      "text": "아뱌-빳자- 니웨-라- 짜,",
+      "beforeTime": 1004.592,
+      "afterTime": 1003.969,
+      "saved": true
+    },
+    {
+      "at": 1795816814972,
+      "action": "드래그 이동",
+      "paragraphIndex": 275,
       "syncIndex": 122,
       "position": 123,
-      "text": "예- 삳따- 아-까-세-짜라-,",
-      "beforeTime": null,
-      "afterTime": 998.888,
+      "text": "닏둑카- 짜누빧다와-.",
+      "beforeTime": 1009.901,
+      "afterTime": 1009.409,
       "saved": true
     },
     {
-      "at": 1794578410578,
-      "action": "마커 삭제",
-      "paragraphIndex": 273,
+      "at": 1795816820951,
+      "action": "드래그 이동",
+      "paragraphIndex": 279,
       "syncIndex": 123,
       "position": 124,
-      "text": "아뱌-빳자- 니웨-라- 짜,",
-      "beforeTime": 1004.76,
-      "afterTime": null,
+      "text": "이당 노- 뿐냥 아-사왁카야-와항 호-뚜.",
+      "beforeTime": 1018.544,
+      "afterTime": 1017.738,
       "saved": true
     },
     {
-      "at": 1794578411163,
-      "action": "마커 추가",
-      "paragraphIndex": 273,
-      "syncIndex": 123,
-      "position": 124,
-      "text": "아뱌-빳자- 니웨-라- 짜,",
-      "beforeTime": null,
-      "afterTime": 1004.592,
-      "saved": true
-    },
-    {
-      "at": 1794578413997,
-      "action": "마커 삭제",
-      "paragraphIndex": 275,
+      "at": 1795816823284,
+      "action": "드래그 이동",
+      "paragraphIndex": 282,
       "syncIndex": 124,
       "position": 125,
-      "text": "닏둑카- 짜누빧다와-.",
-      "beforeTime": 1010.1,
-      "afterTime": null,
+      "text": "이당 노- 뿐냥 닙바-낫싸 빳짜요- 호-뚜.",
+      "beforeTime": 1028.409,
+      "afterTime": 1027.888,
       "saved": true
     },
     {
-      "at": 1794578414992,
-      "action": "마커 추가",
-      "paragraphIndex": 275,
-      "syncIndex": 124,
-      "position": 125,
-      "text": "닏둑카- 짜누빧다와-.",
-      "beforeTime": null,
-      "afterTime": 1009.901,
-      "saved": true
-    },
-    {
-      "at": 1794578419196,
-      "action": "마커 삭제",
-      "paragraphIndex": 279,
+      "at": 1795816834805,
+      "action": "드래그 이동",
+      "paragraphIndex": 285,
       "syncIndex": 125,
       "position": 126,
-      "text": "이당 노- 뿐냥 아-사왁카야-와항 호-뚜.",
-      "beforeTime": 1018.8,
-      "afterTime": null,
+      "text": "이망 노- 뿐냐바-강 삽바삳따-낭 바-제-마.",
+      "beforeTime": 1039.027,
+      "afterTime": 1038.586,
       "saved": true
     },
     {
-      "at": 1794578419983,
-      "action": "마커 추가",
-      "paragraphIndex": 279,
-      "syncIndex": 125,
-      "position": 126,
-      "text": "이당 노- 뿐냥 아-사왁카야-와항 호-뚜.",
-      "beforeTime": null,
-      "afterTime": 1018.544,
-      "saved": true
-    },
-    {
-      "at": 1794578430666,
-      "action": "마커 삭제",
-      "paragraphIndex": 282,
+      "at": 1795816838952,
+      "action": "드래그 이동",
+      "paragraphIndex": 288,
       "syncIndex": 126,
       "position": 127,
-      "text": "이당 노- 뿐냥 닙바-낫싸 빳짜요- 호-뚜.",
-      "beforeTime": 1022.66,
-      "afterTime": null,
+      "text": "삽베- 삳따- 수키따- 바완뚜.",
+      "beforeTime": 1050.866,
+      "afterTime": 1050.308,
       "saved": true
     },
     {
-      "at": 1794578433255,
-      "action": "마커 삭제",
-      "paragraphIndex": 282,
-      "syncIndex": 126,
-      "position": 127,
-      "text": "이당 노- 뿐냥 닙바-낫싸 빳짜요- 호-뚜.",
-      "beforeTime": 1028.64,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578433976,
-      "action": "마커 추가",
-      "paragraphIndex": 282,
-      "syncIndex": 126,
-      "position": 127,
-      "text": "이당 노- 뿐냥 닙바-낫싸 빳짜요- 호-뚜.",
-      "beforeTime": null,
-      "afterTime": 1028.497,
-      "saved": true
-    },
-    {
-      "at": 1794578440815,
-      "action": "마커 삭제",
-      "paragraphIndex": 282,
-      "syncIndex": 126,
-      "position": 127,
-      "text": "이당 노- 뿐냥 닙바-낫싸 빳짜요- 호-뚜.",
-      "beforeTime": 1028.497,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578442194,
-      "action": "마커 추가",
-      "paragraphIndex": 282,
-      "syncIndex": 126,
-      "position": 127,
-      "text": "이당 노- 뿐냥 닙바-낫싸 빳짜요- 호-뚜.",
-      "beforeTime": null,
-      "afterTime": 1028.409,
-      "saved": true
-    },
-    {
-      "at": 1794578444662,
-      "action": "마커 삭제",
-      "paragraphIndex": 285,
+      "at": 1795816841697,
+      "action": "드래그 이동",
+      "paragraphIndex": 291,
       "syncIndex": 127,
       "position": 128,
-      "text": "이망 노- 뿐냐바-강 삽바삳따-낭 바-제-마.",
-      "beforeTime": 1039.36,
-      "afterTime": null,
+      "text": "싸-두! 싸-두! 싸-두!",
+      "beforeTime": 1059.158,
+      "afterTime": 1058.666,
       "saved": true
     },
     {
-      "at": 1794578445487,
-      "action": "마커 추가",
-      "paragraphIndex": 285,
-      "syncIndex": 127,
-      "position": 128,
-      "text": "이망 노- 뿐냐바-강 삽바삳따-낭 바-제-마.",
-      "beforeTime": null,
-      "afterTime": 1039.027,
-      "saved": true
-    },
-    {
-      "at": 1794578450018,
-      "action": "마커 삭제",
-      "paragraphIndex": 288,
+      "at": 1795816846041,
+      "action": "드래그 이동",
+      "paragraphIndex": 295,
       "syncIndex": 128,
       "position": 129,
-      "text": "삽베- 삳따- 수키따- 바완뚜.",
-      "beforeTime": 1044.44,
-      "afterTime": null,
+      "text": "붇당 뿌-제-미.",
+      "beforeTime": 1070.295,
+      "afterTime": 1069.569,
       "saved": true
     },
     {
-      "at": 1794578451639,
-      "action": "마커 삭제",
-      "paragraphIndex": 288,
-      "syncIndex": 128,
-      "position": 129,
-      "text": "삽베- 삳따- 수키따- 바완뚜.",
-      "beforeTime": 1051.12,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578452440,
-      "action": "마커 추가",
-      "paragraphIndex": 288,
-      "syncIndex": 128,
-      "position": 129,
-      "text": "삽베- 삳따- 수키따- 바완뚜.",
-      "beforeTime": null,
-      "afterTime": 1050.866,
-      "saved": true
-    },
-    {
-      "at": 1794578460887,
-      "action": "마커 삭제",
-      "paragraphIndex": 291,
+      "at": 1795816861631,
+      "action": "드래그 이동",
+      "paragraphIndex": 297,
       "syncIndex": 129,
       "position": 130,
-      "text": "싸-두!",
-      "beforeTime": 1059.34,
-      "afterTime": null,
+      "text": "담망 뿌-제-미.",
+      "beforeTime": 1094.551,
+      "afterTime": 1093.108,
       "saved": true
     },
     {
-      "at": 1794578462349,
-      "action": "마커 추가",
-      "paragraphIndex": 291,
-      "syncIndex": 129,
-      "position": 130,
-      "text": "싸-두!",
-      "beforeTime": null,
-      "afterTime": 1059.158,
-      "saved": true
-    },
-    {
-      "at": 1794578470510,
-      "action": "마커 추가",
-      "paragraphIndex": 291,
+      "at": 1795816866649,
+      "action": "드래그 이동",
+      "paragraphIndex": 299,
       "syncIndex": 130,
       "position": 131,
-      "text": "싸-두!",
-      "beforeTime": null,
-      "afterTime": 1061.564,
-      "saved": true
-    },
-    {
-      "at": 1794578472550,
-      "action": "마커 추가",
-      "paragraphIndex": 291,
-      "syncIndex": 131,
-      "position": 132,
-      "text": "싸-두!",
-      "beforeTime": null,
-      "afterTime": 1064.109,
-      "saved": true
-    },
-    {
-      "at": 1794578473892,
-      "action": "마커 삭제",
-      "paragraphIndex": 295,
-      "syncIndex": 132,
-      "position": 133,
-      "text": "붇당 뿌-제-미.",
-      "beforeTime": 1070.56,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578474938,
-      "action": "마커 추가",
-      "paragraphIndex": 295,
-      "syncIndex": 132,
-      "position": 133,
-      "text": "붇당 뿌-제-미.",
-      "beforeTime": null,
-      "afterTime": 1070.471,
-      "saved": true
-    },
-    {
-      "at": 1794578476819,
-      "action": "마커 삭제",
-      "paragraphIndex": 295,
-      "syncIndex": 132,
-      "position": 133,
-      "text": "붇당 뿌-제-미.",
-      "beforeTime": 1070.471,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578477717,
-      "action": "마커 추가",
-      "paragraphIndex": 295,
-      "syncIndex": 132,
-      "position": 133,
-      "text": "붇당 뿌-제-미.",
-      "beforeTime": null,
-      "afterTime": 1070.295,
-      "saved": true
-    },
-    {
-      "at": 1794578482015,
-      "action": "마커 삭제",
-      "paragraphIndex": 297,
-      "syncIndex": 133,
-      "position": 134,
-      "text": "담망 뿌-제-미.",
-      "beforeTime": 1075.18,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578482652,
-      "action": "마커 추가",
-      "paragraphIndex": 297,
-      "syncIndex": 133,
-      "position": 134,
-      "text": "담망 뿌-제-미.",
-      "beforeTime": null,
-      "afterTime": 1074.99,
-      "saved": true
-    },
-    {
-      "at": 1794578489008,
-      "action": "마커 삭제",
-      "paragraphIndex": 299,
-      "syncIndex": 134,
-      "position": 135,
       "text": "상강 뿌-제-미.",
-      "beforeTime": 1081.14,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578492834,
-      "action": "마커 삭제",
-      "paragraphIndex": 299,
-      "syncIndex": 134,
-      "position": 135,
-      "text": "상강 뿌-제-미.",
-      "beforeTime": 1094.96,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578494784,
-      "action": "마커 추가",
-      "paragraphIndex": 299,
-      "syncIndex": 134,
-      "position": 135,
-      "text": "상강 뿌-제-미.",
-      "beforeTime": null,
-      "afterTime": 1094.551,
-      "saved": true
-    },
-    {
-      "at": 1794578498226,
-      "action": "마커 추가",
-      "paragraphIndex": -1,
-      "syncIndex": 135,
-      "position": 136,
-      "text": "자막 미연결 마커",
-      "beforeTime": null,
-      "afterTime": 1099.114,
-      "saved": true
-    },
-    {
-      "at": 1794578503522,
-      "action": "마커 삭제",
-      "paragraphIndex": -1,
-      "syncIndex": 136,
-      "position": 137,
-      "text": "자막 미연결 마커",
-      "beforeTime": 1101.86,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578504895,
-      "action": "마커 삭제",
-      "paragraphIndex": -1,
-      "syncIndex": 136,
-      "position": 137,
-      "text": "자막 미연결 마커",
-      "beforeTime": 1103.76,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578506222,
-      "action": "마커 삭제",
-      "paragraphIndex": -1,
-      "syncIndex": 136,
-      "position": 137,
-      "text": "자막 미연결 마커",
-      "beforeTime": 1106.42,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578507798,
-      "action": "마커 삭제",
-      "paragraphIndex": -1,
-      "syncIndex": 136,
-      "position": 137,
-      "text": "자막 미연결 마커",
-      "beforeTime": 1109.12,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578516558,
-      "action": "마커 추가",
-      "paragraphIndex": -1,
-      "syncIndex": 136,
-      "position": 137,
-      "text": "자막 미연결 마커",
-      "beforeTime": null,
-      "afterTime": 1120.628,
-      "saved": true
-    },
-    {
-      "at": 1794578519409,
-      "action": "마커 삭제",
-      "paragraphIndex": -1,
-      "syncIndex": 137,
-      "position": 138,
-      "text": "자막 미연결 마커",
-      "beforeTime": 1125.54,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578521095,
-      "action": "마커 삭제",
-      "paragraphIndex": -1,
-      "syncIndex": 137,
-      "position": 138,
-      "text": "자막 미연결 마커",
-      "beforeTime": 1127.92,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578522783,
-      "action": "마커 삭제",
-      "paragraphIndex": -1,
-      "syncIndex": 137,
-      "position": 138,
-      "text": "자막 미연결 마커",
-      "beforeTime": 1132.96,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794578524246,
-      "action": "마커 삭제",
-      "paragraphIndex": -1,
-      "syncIndex": 137,
-      "position": 138,
-      "text": "자막 미연결 마커",
-      "beforeTime": 1135.56,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794587552706,
-      "action": "마커 삭제",
-      "paragraphIndex": 297,
-      "syncIndex": 133,
-      "position": 134,
-      "text": "담망 뿌-제-미.",
-      "beforeTime": 1074.99,
-      "afterTime": null,
-      "saved": true
-    },
-    {
-      "at": 1794587602673,
-      "action": "마커 삭제",
-      "paragraphIndex": 299,
-      "syncIndex": 134,
-      "position": 135,
-      "text": "상강 뿌-제-미.",
-      "beforeTime": 1099.114,
-      "afterTime": null,
+      "beforeTime": 1120.065,
+      "afterTime": 1118.974,
       "saved": true
     }
   ],
   "undoHistory": [],
   "createdAt": 1793627815851,
-  "updatedAt": 1794657420949,
+  "updatedAt": 1795816870212,
   "completedAt": 1793627815851,
   "autoSyncRecordedAt": 1793627815851,
   "sentenceCount": 131,
   "lastEditedParagraphIndex": 299,
   "lastEditedSyncIndex": 130,
   "exportFormat": "buddhamagga-sentence-sync-v1",
-  "exportedAt": "2026-11-14T11:57:00.949Z"
+  "exportedAt": "2026-11-27T22:01:10.337Z",
+  "setMeta": {
+    "temple": "빤디따라마",
+    "pujaType": "morning",
+    "title": "아침예불 · 8계",
+    "variant": "8",
+    "hasText": true,
+    "hasAudio": true,
+    "textFile": "puja/pandita-morning-8.html",
+    "audioFile": "data/audio/pandita/pandita-morning-8.mp3"
+  },
+  "temple": "빤디따라마",
+  "pujaType": "morning",
+  "title": "아침예불 · 8계"
 }

@@ -1,7 +1,7 @@
 {
   "schema": "buddhamagga-puja-catalog",
   "version": 1,
-  "updatedAt": "2026-11-28T06:26:00+09:00",
+  "updatedAt": "2026-11-28T07:02:00+09:00",
   "packs": [
     {
       "id": "pandita-morning-5",
@@ -10,8 +10,8 @@
       "variant": "5",
       "title": "아침예불 · 5계",
       "description": "빤디따라마 선원 아침예불 (5계 · 원음 독송 포함)",
-      "version": 1,
-      "updatedAt": "2026-11-28T06:26:00+09:00",
+      "version": 2,
+      "updatedAt": "2026-11-28T07:02:00+09:00",
       "textUrl": "/packs/pandita-morning-5/text.html",
       "audioUrl": "",
       "syncUrl": "/packs/pandita-morning-5/sync.json",
@@ -25,8 +25,8 @@
       "variant": "8",
       "title": "아침예불 · 8계",
       "description": "빤디따라마 선원 아침예불 (8계 포살일 · 원음 독송 포함)",
-      "version": 1,
-      "updatedAt": "2026-11-28T06:26:00+09:00",
+      "version": 2,
+      "updatedAt": "2026-11-28T07:02:00+09:00",
       "textUrl": "/packs/pandita-morning-8/text.html",
       "audioUrl": "",
       "syncUrl": "/packs/pandita-morning-8/sync.json",
